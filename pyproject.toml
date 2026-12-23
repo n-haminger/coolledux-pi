@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coolledux-pi"
+version = "0.1.0"
+description = "Native scrolling text and a compact pixel library for 96 × 16 CoolLEDUX BLE signs"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT AND OFL-1.1 AND CC-BY-4.0 AND CC0-1.0"
+license-files = ["LICENSE", "NOTICE.md", "licenses/*.txt"]
+dependencies = [
+  "Pillow>=10",
+  "coolledux-ble @ https://codeload.github.com/CharlesLennon/coolledux-ble/zip/4f5656d9882adb4926c9dff4dc3fa5783b40a7ac#sha256=b92f7b7cc898f924c98010a412182fc8dc8477246ed857c02d05aadc2813fa74"
+]
+
+[project.scripts]
+coolled-pi = "coolled_pi.__main__:main"
+
+[tool.setuptools]
+packages = ["coolled_pi", "coolled_pi.data"]
+
+[tool.setuptools.package-data]
+coolled_pi = ["data/*.json", "data/*.png"]

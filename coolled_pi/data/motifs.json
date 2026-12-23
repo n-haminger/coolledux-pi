@@ -1,0 +1,7107 @@
+{
+ "N001": {
+  "name": "Regenbogen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f308/512.gif",
+  "sha256": "0e1140d826ba66668f9bd1533076ffad39a668d3691c05d1f2e8cc9932c736fd",
+  "frames": [
+   4736,
+   4737,
+   4738,
+   4739,
+   4740,
+   4741,
+   4742,
+   4743,
+   4744,
+   4745,
+   4746,
+   4747
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    1,
+    450
+   ],
+   [
+    3,
+    150
+   ],
+   [
+    5,
+    600
+   ],
+   [
+    8,
+    150
+   ],
+   [
+    9,
+    150
+   ],
+   [
+    10,
+    300
+   ]
+  ]
+ },
+ "N002": {
+  "name": "Sonne",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f31e/512.gif",
+  "sha256": "6e0fef4fd7bbcd84f55fcb6f61f5c28e231ef65ad70dcfe3f0e6a2fb6bec4bd8",
+  "frames": [
+   4748,
+   4749,
+   4750,
+   4751,
+   4752,
+   4753,
+   4754,
+   4755,
+   4756,
+   4757,
+   4758,
+   4759
+  ],
+  "delay": 140,
+  "compact": [
+   [
+    2,
+    560
+   ],
+   [
+    4,
+    140
+   ],
+   [
+    5,
+    140
+   ],
+   [
+    6,
+    140
+   ],
+   [
+    8,
+    420
+   ],
+   [
+    10,
+    280
+   ]
+  ]
+ },
+ "N003": {
+  "name": "Funkelstern",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif",
+  "sha256": "afad2fcfbaee6af6749cb8bf9b63bb4408e69ae45f29305aa596a3f7fd855faa",
+  "frames": [
+   4760,
+   4761,
+   4762,
+   4763,
+   4764,
+   4765,
+   4766,
+   4767,
+   4768,
+   4769,
+   4770,
+   4771
+  ],
+  "delay": 135,
+  "compact": [
+   [
+    1,
+    405
+   ],
+   [
+    3,
+    135
+   ],
+   [
+    4,
+    270
+   ],
+   [
+    7,
+    405
+   ],
+   [
+    9,
+    135
+   ],
+   [
+    10,
+    270
+   ]
+  ]
+ },
+ "N004": {
+  "name": "Regenwolke",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f327/512.gif",
+  "sha256": "276a1dd4cfbaa470132d85ada1bd40214b78a577750213f62ef65b332f8d2bf7",
+  "frames": [
+   4772,
+   4773,
+   4774,
+   4775,
+   4776,
+   4777,
+   4778,
+   4779,
+   4780,
+   4781,
+   4782,
+   4783
+  ],
+  "delay": 245,
+  "compact": [
+   [
+    1,
+    735
+   ],
+   [
+    3,
+    490
+   ],
+   [
+    5,
+    245
+   ],
+   [
+    6,
+    245
+   ],
+   [
+    7,
+    245
+   ],
+   [
+    10,
+    980
+   ]
+  ]
+ },
+ "N005": {
+  "name": "Tulpe",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif",
+  "sha256": "34c9fe7f22263f63fc122c68bb9c0cacf1af6d5a981aac74d47c2217ce7444c3",
+  "frames": [
+   4784,
+   4785,
+   4786,
+   4787,
+   4788,
+   4789,
+   4790,
+   4791,
+   4792,
+   4793,
+   4794,
+   4795
+  ],
+  "delay": 280,
+  "compact": [
+   [
+    0,
+    560
+   ],
+   [
+    2,
+    560
+   ],
+   [
+    4,
+    560
+   ],
+   [
+    6,
+    280
+   ],
+   [
+    7,
+    280
+   ],
+   [
+    9,
+    1120
+   ]
+  ]
+ },
+ "N006": {
+  "name": "Kleeblatt",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f340/512.gif",
+  "sha256": "5cf47bd8a56a43e44b2a62e8f5a1bb1219066fe9c23a16bfa063cc0e75aee149",
+  "frames": [
+   4796,
+   4797,
+   4798,
+   4799,
+   4800,
+   4801,
+   4802,
+   4803,
+   4804,
+   4805,
+   4806,
+   4807
+  ],
+  "delay": 135,
+  "compact": [
+   [
+    1,
+    540
+   ],
+   [
+    4,
+    135
+   ],
+   [
+    5,
+    135
+   ],
+   [
+    6,
+    135
+   ],
+   [
+    7,
+    270
+   ],
+   [
+    10,
+    405
+   ]
+  ]
+ },
+ "N007": {
+  "name": "Apfel",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f34e/512.gif",
+  "sha256": "a8f853e85c412251bf70325962d51f144f43c9bff29f247f3b240f18aa7c3508",
+  "frames": [
+   4808,
+   4809,
+   4810,
+   4811,
+   4812,
+   4813,
+   4814,
+   4815,
+   4816,
+   4817,
+   4818,
+   4819
+  ],
+  "delay": 75,
+  "compact": [
+   [
+    0,
+    75
+   ],
+   [
+    2,
+    225
+   ],
+   [
+    5,
+    225
+   ],
+   [
+    7,
+    75
+   ],
+   [
+    8,
+    75
+   ],
+   [
+    10,
+    225
+   ]
+  ]
+ },
+ "N008": {
+  "name": "Burger",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f354/512.gif",
+  "sha256": "8244c43e4d0f13f987f8683fe727aa2fe7bca167a141678f2273630d9a546189",
+  "frames": [
+   4820,
+   4821,
+   4822,
+   4823,
+   4824,
+   4825,
+   4826,
+   4827,
+   4828,
+   4829,
+   4830,
+   4831
+  ],
+  "delay": 198,
+  "compact": [
+   [
+    0,
+    198
+   ],
+   [
+    1,
+    198
+   ],
+   [
+    2,
+    594
+   ],
+   [
+    5,
+    396
+   ],
+   [
+    8,
+    594
+   ],
+   [
+    10,
+    396
+   ]
+  ]
+ },
+ "N009": {
+  "name": "Pizza",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f355/512.gif",
+  "sha256": "77c739a3ad75b2363b617f4e8c68a18bbe219c1bff86dd5ac0b7d618f87c11f7",
+  "frames": [
+   4832,
+   4833,
+   4834,
+   4835,
+   4836,
+   4837,
+   4838,
+   4839,
+   4840,
+   4841,
+   4842,
+   4843
+  ],
+  "delay": 188,
+  "compact": [
+   [
+    0,
+    376
+   ],
+   [
+    3,
+    564
+   ],
+   [
+    6,
+    564
+   ],
+   [
+    8,
+    376
+   ],
+   [
+    10,
+    188
+   ],
+   [
+    11,
+    188
+   ]
+  ]
+ },
+ "N010": {
+  "name": "Anstoßen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f37b/512.gif",
+  "sha256": "d4a35e206f09ff49d45fc44953c3f209d80ccdae009c6a11cccd7e2ec2573198",
+  "frames": [
+   4844,
+   4845,
+   4846,
+   4847,
+   4848,
+   4849,
+   4850,
+   4851,
+   4852,
+   4853,
+   4854,
+   4855
+  ],
+  "delay": 132,
+  "compact": [
+   [
+    0,
+    264
+   ],
+   [
+    3,
+    396
+   ],
+   [
+    5,
+    132
+   ],
+   [
+    7,
+    396
+   ],
+   [
+    9,
+    132
+   ],
+   [
+    10,
+    264
+   ]
+  ]
+ },
+ "N011": {
+  "name": "Popcorn",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif",
+  "sha256": "941821e1bf5aa35c260f3189a92337f7a1be85fd8c05cebf25522a286c39fb68",
+  "frames": [
+   4856,
+   4857,
+   4858,
+   4859,
+   4860,
+   4861,
+   4862,
+   4863,
+   4864,
+   4865,
+   4866,
+   4867
+  ],
+  "delay": 215,
+  "compact": [
+   [
+    1,
+    645
+   ],
+   [
+    4,
+    645
+   ],
+   [
+    6,
+    215
+   ],
+   [
+    7,
+    215
+   ],
+   [
+    8,
+    215
+   ],
+   [
+    10,
+    645
+   ]
+  ]
+ },
+ "N012": {
+  "name": "Geschenk",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f381/512.gif",
+  "sha256": "1a50c04649cea800c8ad3dfeb8ea5a8c808390630caa492d46f249b3cfe44b23",
+  "frames": [
+   4868,
+   4869,
+   4870,
+   4871,
+   4872,
+   4873,
+   4874,
+   4875,
+   4876,
+   4877,
+   4878,
+   4879
+  ],
+  "delay": 180,
+  "compact": [
+   [
+    0,
+    180
+   ],
+   [
+    2,
+    540
+   ],
+   [
+    4,
+    180
+   ],
+   [
+    5,
+    180
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    9,
+    720
+   ]
+  ]
+ },
+ "N013": {
+  "name": "Geburtstag",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f382/512.gif",
+  "sha256": "ae7b7bc33500a61e0c7fd43299480c3bd7167d341cb893f527d110b527004d38",
+  "frames": [
+   4880,
+   4881,
+   4882,
+   4883,
+   4884,
+   4885,
+   4886,
+   4887,
+   4888,
+   4889,
+   4890,
+   4891
+  ],
+  "delay": 198,
+  "compact": [
+   [
+    0,
+    198
+   ],
+   [
+    1,
+    198
+   ],
+   [
+    3,
+    594
+   ],
+   [
+    6,
+    594
+   ],
+   [
+    9,
+    594
+   ],
+   [
+    11,
+    198
+   ]
+  ]
+ },
+ "N014": {
+  "name": "Ballon",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f388/512.gif",
+  "sha256": "295a8a149daacf199e490f09e5f34a3c9de2e6270cf6034b99ca7b23957a0a92",
+  "frames": [
+   4892,
+   4893,
+   4894,
+   4895,
+   4896,
+   4897,
+   4898,
+   4899,
+   4900,
+   4901,
+   4902,
+   4903
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    10,
+    360
+   ]
+  ]
+ },
+ "N015": {
+  "name": "Konfetti",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f389/512.gif",
+  "sha256": "86879c45175f3901a8676d9b0bb5132c7a98b20a9f40487c21e4c896ce196616",
+  "frames": [
+   4904,
+   4905,
+   4906,
+   4907,
+   4908,
+   4909,
+   4910,
+   4911,
+   4912,
+   4913,
+   4914,
+   4915
+  ],
+  "delay": 115,
+  "compact": [
+   [
+    1,
+    345
+   ],
+   [
+    3,
+    115
+   ],
+   [
+    4,
+    115
+   ],
+   [
+    5,
+    115
+   ],
+   [
+    7,
+    345
+   ],
+   [
+    10,
+    345
+   ]
+  ]
+ },
+ "N016": {
+  "name": "Biene",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f41d/512.gif",
+  "sha256": "eccd3704b6bef2040ef4b0bad698c5df86d5e2113e6bb8f8c821f205d54459d4",
+  "frames": [
+   4916,
+   4917,
+   4918,
+   4919,
+   4920,
+   4921,
+   4922,
+   4923,
+   4924,
+   4925,
+   4926,
+   4927
+  ],
+  "delay": 412,
+  "compact": [
+   [
+    0,
+    412
+   ],
+   [
+    1,
+    824
+   ],
+   [
+    4,
+    1236
+   ],
+   [
+    7,
+    1236
+   ],
+   [
+    9,
+    412
+   ],
+   [
+    10,
+    824
+   ]
+  ]
+ },
+ "N017": {
+  "name": "Frosch",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f438/512.gif",
+  "sha256": "306578caedf65e832c3be760fa84fbe3ec3cd99cb995c2578bdea7d94ddc2a1d",
+  "frames": [
+   4928,
+   4929,
+   4930,
+   4931,
+   4932,
+   4933,
+   4934,
+   4935,
+   4936,
+   4937,
+   4938,
+   4939
+  ],
+  "delay": 305,
+  "compact": [
+   [
+    0,
+    915
+   ],
+   [
+    4,
+    1220
+   ],
+   [
+    7,
+    610
+   ],
+   [
+    9,
+    305
+   ],
+   [
+    10,
+    305
+   ],
+   [
+    11,
+    305
+   ]
+  ]
+ },
+ "N018": {
+  "name": "Augen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f440/512.gif",
+  "sha256": "cd74f25ba724237765bc5d481a4a1c20299a4cd85ee8949b78123a0cb729a1b0",
+  "frames": [
+   4940,
+   4941,
+   4942,
+   4943,
+   4944,
+   4945,
+   4946,
+   4947,
+   4948,
+   4949,
+   4950,
+   4951
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    0,
+    150
+   ],
+   [
+    3,
+    600
+   ],
+   [
+    5,
+    300
+   ],
+   [
+    7,
+    150
+   ],
+   [
+    9,
+    450
+   ],
+   [
+    11,
+    150
+   ]
+  ]
+ },
+ "N019": {
+  "name": "Winken",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif",
+  "sha256": "1025c22c790ada1e071c0ace357817a7745c356b2ace3cb0e508329f67ff9fe0",
+  "frames": [
+   4952,
+   4953,
+   4954,
+   4955,
+   4956,
+   4957,
+   4958,
+   4959,
+   4960,
+   4961,
+   4962,
+   4963
+  ],
+  "delay": 115,
+  "compact": [
+   [
+    0,
+    115
+   ],
+   [
+    3,
+    345
+   ],
+   [
+    4,
+    230
+   ],
+   [
+    6,
+    115
+   ],
+   [
+    9,
+    345
+   ],
+   [
+    10,
+    230
+   ]
+  ]
+ },
+ "N020": {
+  "name": "Daumen hoch",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f44d/512.gif",
+  "sha256": "6f9e0ded0161c86e3d7ab1f42c8d0ad4c609bbce86d0c04092127f94b373134b",
+  "frames": [
+   4964,
+   4965,
+   4966,
+   4967,
+   4968,
+   4969,
+   4970,
+   4971,
+   4972,
+   4973,
+   4974,
+   4975
+  ],
+  "delay": 90,
+  "compact": [
+   [
+    0,
+    180
+   ],
+   [
+    2,
+    90
+   ],
+   [
+    3,
+    90
+   ],
+   [
+    5,
+    270
+   ],
+   [
+    7,
+    180
+   ],
+   [
+    10,
+    270
+   ]
+  ]
+ },
+ "N021": {
+  "name": "Applaus",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f44f/512.gif",
+  "sha256": "36a2cd7143f1028f746c470889a1ba6d8b71f073b97f5dbdd1130ee2b000b867",
+  "frames": [
+   4976,
+   4977,
+   4978,
+   4979,
+   4980,
+   4981,
+   4982,
+   4983,
+   4984,
+   4985,
+   4986,
+   4987
+  ],
+  "delay": 70,
+  "compact": [
+   [
+    0,
+    140
+   ],
+   [
+    2,
+    70
+   ],
+   [
+    4,
+    140
+   ],
+   [
+    7,
+    210
+   ],
+   [
+    9,
+    210
+   ],
+   [
+    11,
+    70
+   ]
+  ]
+ },
+ "N022": {
+  "name": "Zwei Herzen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f495/512.gif",
+  "sha256": "3aa5366e8d751f6dcb4be125c6515b5f78daf56275d7d7c9cc521ef59e06168b",
+  "frames": [
+   4988,
+   4989,
+   4990,
+   4991,
+   4992,
+   4993,
+   4994,
+   4995,
+   4996,
+   4997,
+   4998,
+   4999
+  ],
+  "delay": 92,
+  "compact": [
+   [
+    1,
+    276
+   ],
+   [
+    3,
+    92
+   ],
+   [
+    4,
+    184
+   ],
+   [
+    7,
+    276
+   ],
+   [
+    9,
+    92
+   ],
+   [
+    10,
+    184
+   ]
+  ]
+ },
+ "N023": {
+  "name": "Glitzerherz",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif",
+  "sha256": "a78ff5904db90a77a98a6a319e8f6cfdf8c6593aa34c03479e038b466e9c204e",
+  "frames": [
+   5000,
+   5001,
+   5002,
+   5003,
+   5004,
+   5005,
+   5006,
+   5007,
+   5008,
+   5009,
+   5010,
+   5011
+  ],
+  "delay": 75,
+  "compact": [
+   [
+    0,
+    150
+   ],
+   [
+    2,
+    75
+   ],
+   [
+    3,
+    150
+   ],
+   [
+    6,
+    225
+   ],
+   [
+    8,
+    150
+   ],
+   [
+    10,
+    150
+   ]
+  ]
+ },
+ "N024": {
+  "name": "Idee",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif",
+  "sha256": "b42b175b8aec3388116fd9b0b707134a753d52a91bba17b34ea0729494f10b12",
+  "frames": [
+   5012,
+   5013,
+   5014,
+   5015,
+   5016,
+   5017,
+   5018,
+   5019,
+   5020,
+   5021,
+   5022,
+   5023
+  ],
+  "delay": 180,
+  "compact": [
+   [
+    0,
+    360
+   ],
+   [
+    2,
+    180
+   ],
+   [
+    3,
+    180
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    7,
+    540
+   ],
+   [
+    10,
+    540
+   ]
+  ]
+ },
+ "N025": {
+  "name": "Knall",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a5/512.gif",
+  "sha256": "3f188e9b06241c51c74523e1f8e9ffe9f3e133822d58926021031fc8d7cd36bb",
+  "frames": [
+   5024,
+   5025,
+   5026,
+   5027,
+   5028,
+   5029,
+   5030,
+   5031,
+   5032,
+   5033,
+   5034,
+   5035
+  ],
+  "delay": 95,
+  "compact": [
+   [
+    0,
+    95
+   ],
+   [
+    2,
+    285
+   ],
+   [
+    5,
+    285
+   ],
+   [
+    7,
+    95
+   ],
+   [
+    9,
+    285
+   ],
+   [
+    11,
+    95
+   ]
+  ]
+ },
+ "N026": {
+  "name": "Stark",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f4aa/512.gif",
+  "sha256": "e3b3eed21515c83a387c227371c3566456f43c597c27bb8ed7096db15098de5b",
+  "frames": [
+   5036,
+   5037,
+   5038,
+   5039,
+   5040,
+   5041,
+   5042,
+   5043,
+   5044,
+   5045,
+   5046,
+   5047
+  ],
+  "delay": 118,
+  "compact": [
+   [
+    1,
+    354
+   ],
+   [
+    3,
+    118
+   ],
+   [
+    4,
+    236
+   ],
+   [
+    6,
+    118
+   ],
+   [
+    7,
+    118
+   ],
+   [
+    9,
+    472
+   ]
+  ]
+ },
+ "N027": {
+  "name": "Sternschnuppe",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif",
+  "sha256": "a162fbb3d91a074f31f36dd162222ddbb994c5aa8320d2380c8b3641e1b0d452",
+  "frames": [
+   5048,
+   5049,
+   5050,
+   5051,
+   5052,
+   5053,
+   5054,
+   5055,
+   5056,
+   5057,
+   5058,
+   5059
+  ],
+  "delay": 90,
+  "compact": [
+   [
+    1,
+    270
+   ],
+   [
+    3,
+    90
+   ],
+   [
+    4,
+    90
+   ],
+   [
+    5,
+    180
+   ],
+   [
+    8,
+    270
+   ],
+   [
+    10,
+    180
+   ]
+  ]
+ },
+ "N028": {
+  "name": "Hundert",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f4af/512.gif",
+  "sha256": "35f5b266c961602799985a5bd71e282738efe2d80ee1a0db13e9c12fead01581",
+  "frames": [
+   5060,
+   5061,
+   5062,
+   5063,
+   5064,
+   5065,
+   5066,
+   5067,
+   5068,
+   5069,
+   5070,
+   5071
+  ],
+  "delay": 170,
+  "compact": [
+   [
+    1,
+    510
+   ],
+   [
+    3,
+    170
+   ],
+   [
+    4,
+    170
+   ],
+   [
+    6,
+    510
+   ],
+   [
+    8,
+    170
+   ],
+   [
+    10,
+    510
+   ]
+  ]
+ },
+ "N029": {
+  "name": "Glocke",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f514/512.gif",
+  "sha256": "a3fadf9a779b32aa968b7c49f945733032d013b103d22baccea9dc5005c3990e",
+  "frames": [
+   5072,
+   5073,
+   5074,
+   5075,
+   5076,
+   5077,
+   5078,
+   5079,
+   5080,
+   5081,
+   5082,
+   5083
+  ],
+  "delay": 70,
+  "compact": [
+   [
+    0,
+    140
+   ],
+   [
+    2,
+    70
+   ],
+   [
+    3,
+    70
+   ],
+   [
+    5,
+    280
+   ],
+   [
+    8,
+    70
+   ],
+   [
+    10,
+    210
+   ]
+  ]
+ },
+ "N030": {
+  "name": "Feuer",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif",
+  "sha256": "d8785d856b415fed27d3fafde40cc34bfb2ef9f2bffeecc9cbe7b3428e0f7e3e",
+  "frames": [
+   5084,
+   5085,
+   5086,
+   5087,
+   5088,
+   5089,
+   5090,
+   5091,
+   5092,
+   5093,
+   5094,
+   5095
+  ],
+  "delay": 82,
+  "compact": [
+   [
+    0,
+    164
+   ],
+   [
+    2,
+    164
+   ],
+   [
+    5,
+    246
+   ],
+   [
+    7,
+    82
+   ],
+   [
+    8,
+    164
+   ],
+   [
+    10,
+    164
+   ]
+  ]
+ },
+ "N031": {
+  "name": "Fröhlich",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f600/512.gif",
+  "sha256": "1fa8d23983927d7d5cd1e854e589821da5c3d2c11a866128fe3a688a9ee888fb",
+  "frames": [
+   5096,
+   5097,
+   5098,
+   5099,
+   5100,
+   5101,
+   5102,
+   5103,
+   5104,
+   5105,
+   5106,
+   5107
+  ],
+  "delay": 175,
+  "compact": [
+   [
+    0,
+    175
+   ],
+   [
+    2,
+    525
+   ],
+   [
+    4,
+    175
+   ],
+   [
+    5,
+    350
+   ],
+   [
+    8,
+    525
+   ],
+   [
+    10,
+    350
+   ]
+  ]
+ },
+ "N032": {
+  "name": "Freudentränen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f602/512.gif",
+  "sha256": "ed0f5e16efdbed5d64db46c41cdbbe6bc9a1d8ca2fd8466553a4230b63c59f14",
+  "frames": [
+   5108,
+   5109,
+   5110,
+   5111,
+   5112,
+   5113,
+   5114,
+   5115,
+   5116,
+   5117,
+   5118,
+   5119
+  ],
+  "delay": 148,
+  "compact": [
+   [
+    0,
+    148
+   ],
+   [
+    2,
+    444
+   ],
+   [
+    4,
+    148
+   ],
+   [
+    6,
+    444
+   ],
+   [
+    10,
+    444
+   ],
+   [
+    11,
+    148
+   ]
+  ]
+ },
+ "N033": {
+  "name": "Durchatmen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f605/512.gif",
+  "sha256": "58b5c0f727b7a8830c54719192affd781e1e105787f98b15c6cf2384f0c78d83",
+  "frames": [
+   5120,
+   5121,
+   5122,
+   5123,
+   5124,
+   5125,
+   5126,
+   5127,
+   5128,
+   5129,
+   5130,
+   5131
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    2,
+    600
+   ],
+   [
+    6,
+    450
+   ],
+   [
+    7,
+    300
+   ],
+   [
+    9,
+    150
+   ],
+   [
+    10,
+    150
+   ],
+   [
+    11,
+    150
+   ]
+  ]
+ },
+ "N034": {
+  "name": "Engel",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f607/512.gif",
+  "sha256": "bbc4ac38bf92e3a586478ed4606dbd8ebd058bcc22e87e4dd880bf79867ef135",
+  "frames": [
+   5132,
+   5133,
+   5134,
+   5135,
+   5136,
+   5137,
+   5138,
+   5139,
+   5140,
+   5141,
+   5142,
+   5143
+  ],
+  "delay": 258,
+  "compact": [
+   [
+    0,
+    516
+   ],
+   [
+    2,
+    258
+   ],
+   [
+    3,
+    258
+   ],
+   [
+    5,
+    774
+   ],
+   [
+    8,
+    774
+   ],
+   [
+    10,
+    516
+   ]
+  ]
+ },
+ "N035": {
+  "name": "Teufel",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f608/512.gif",
+  "sha256": "668aca2461e850f223f71cbcce63e8af3fc9839cbf1e8e2578c260a2b5576b8f",
+  "frames": [
+   5144,
+   5145,
+   5146,
+   5147,
+   5148,
+   5149,
+   5150,
+   5151,
+   5152,
+   5153,
+   5154,
+   5155
+  ],
+  "delay": 262,
+  "compact": [
+   [
+    0,
+    262
+   ],
+   [
+    2,
+    786
+   ],
+   [
+    4,
+    262
+   ],
+   [
+    5,
+    262
+   ],
+   [
+    7,
+    786
+   ],
+   [
+    10,
+    786
+   ]
+  ]
+ },
+ "N036": {
+  "name": "Lächeln",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f60a/512.gif",
+  "sha256": "14770678a534f3c749e19dc14aba1a3404dcdf61cdee511e2a2127839942e070",
+  "frames": [
+   5156,
+   5157,
+   5158,
+   5159,
+   5160,
+   5161,
+   5162,
+   5163,
+   5164,
+   5165,
+   5166,
+   5167
+  ],
+  "delay": 200,
+  "compact": [
+   [
+    0,
+    400
+   ],
+   [
+    2,
+    200
+   ],
+   [
+    4,
+    600
+   ],
+   [
+    6,
+    400
+   ],
+   [
+    9,
+    600
+   ],
+   [
+    11,
+    200
+   ]
+  ]
+ },
+ "N037": {
+  "name": "Lecker",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f60b/512.gif",
+  "sha256": "01862c0258cdbe6dd22a48c951ce407f99331e1318026df60b44d27c5d2f4dfe",
+  "frames": [
+   5168,
+   5169,
+   5170,
+   5171,
+   5172,
+   5173,
+   5174,
+   5175,
+   5176,
+   5177,
+   5178,
+   5179
+  ],
+  "delay": 108,
+  "compact": [
+   [
+    0,
+    216
+   ],
+   [
+    2,
+    216
+   ],
+   [
+    4,
+    108
+   ],
+   [
+    7,
+    432
+   ],
+   [
+    9,
+    108
+   ],
+   [
+    10,
+    216
+   ]
+  ]
+ },
+ "N038": {
+  "name": "Herzaugen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f60d/512.gif",
+  "sha256": "8b891ba60e3d7cd9c508368094dbc2c8a8cb631190116b555e675c46ab255154",
+  "frames": [
+   5180,
+   5181,
+   5182,
+   5183,
+   5184,
+   5185,
+   5186,
+   5187,
+   5188,
+   5189,
+   5190,
+   5191
+  ],
+  "delay": 130,
+  "compact": [
+   [
+    0,
+    130
+   ],
+   [
+    1,
+    260
+   ],
+   [
+    3,
+    130
+   ],
+   [
+    4,
+    130
+   ],
+   [
+    7,
+    520
+   ],
+   [
+    10,
+    390
+   ]
+  ]
+ },
+ "N039": {
+  "name": "Sonnenbrille",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f60e/512.gif",
+  "sha256": "9bc24379d9d52a3a863f7a7bd53bef063cd8651fd90e3a035fcb710897c75ad5",
+  "frames": [
+   5192,
+   5193,
+   5194,
+   5195,
+   5196,
+   5197,
+   5198,
+   5199,
+   5200,
+   5201,
+   5202,
+   5203
+  ],
+  "delay": 182,
+  "compact": [
+   [
+    0,
+    182
+   ],
+   [
+    1,
+    364
+   ],
+   [
+    4,
+    546
+   ],
+   [
+    6,
+    182
+   ],
+   [
+    7,
+    364
+   ],
+   [
+    10,
+    546
+   ]
+  ]
+ },
+ "N040": {
+  "name": "Küsschen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f618/512.gif",
+  "sha256": "83a4914484a3dcb34b2811a40545a7d3e34941eb74838cadf538c82213e665e4",
+  "frames": [
+   5204,
+   5205,
+   5206,
+   5207,
+   5208,
+   5209,
+   5210,
+   5211,
+   5212,
+   5213,
+   5214,
+   5215
+  ],
+  "delay": 132,
+  "compact": [
+   [
+    0,
+    264
+   ],
+   [
+    3,
+    396
+   ],
+   [
+    6,
+    396
+   ],
+   [
+    8,
+    132
+   ],
+   [
+    9,
+    132
+   ],
+   [
+    10,
+    264
+   ]
+  ]
+ },
+ "N041": {
+  "name": "Schlafen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f634/512.gif",
+  "sha256": "a9b8b73c95385d121fd476e0aca68337001b423ba352c5d7c12c8b462977b6d8",
+  "frames": [
+   5216,
+   5217,
+   5218,
+   5219,
+   5220,
+   5221,
+   5222,
+   5223,
+   5224,
+   5225,
+   5226,
+   5227
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    0,
+    300
+   ],
+   [
+    2,
+    150
+   ],
+   [
+    3,
+    300
+   ],
+   [
+    6,
+    450
+   ],
+   [
+    8,
+    150
+   ],
+   [
+    10,
+    450
+   ]
+  ]
+ },
+ "N042": {
+  "name": "Kopfstand",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f643/512.gif",
+  "sha256": "7bbe429170611e923d0a6398504be984de8514ec6f5f89a37493d1679e1d60b6",
+  "frames": [
+   5228,
+   5229,
+   5230,
+   5231,
+   5232,
+   5233,
+   5234,
+   5235,
+   5236,
+   5237,
+   5238,
+   5239
+  ],
+  "delay": 132,
+  "compact": [
+   [
+    1,
+    396
+   ],
+   [
+    3,
+    132
+   ],
+   [
+    4,
+    132
+   ],
+   [
+    5,
+    132
+   ],
+   [
+    6,
+    396
+   ],
+   [
+    10,
+    396
+   ]
+  ]
+ },
+ "N043": {
+  "name": "Danke",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f64f/512.gif",
+  "sha256": "34ca6f3db7c2b6b3cf60af4f3aecb8c2a0ff8e6d9b20549dc12331d5cff18c34",
+  "frames": [
+   5240,
+   5241,
+   5242,
+   5243,
+   5244,
+   5245,
+   5246,
+   5247,
+   5248,
+   5249,
+   5250,
+   5251
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    1,
+    450
+   ],
+   [
+    3,
+    150
+   ],
+   [
+    4,
+    150
+   ],
+   [
+    6,
+    450
+   ],
+   [
+    8,
+    150
+   ],
+   [
+    10,
+    450
+   ]
+  ]
+ },
+ "N044": {
+  "name": "Rakete",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif",
+  "sha256": "d644d67d81484688452b5d4bc1f79e98333a33b4fe4c03283839dd9008f19a5f",
+  "frames": [
+   5252,
+   5253,
+   5254,
+   5255,
+   5256,
+   5257,
+   5258,
+   5259,
+   5260,
+   5261,
+   5262,
+   5263
+  ],
+  "delay": 70,
+  "compact": [
+   [
+    0,
+    140
+   ],
+   [
+    2,
+    70
+   ],
+   [
+    4,
+    210
+   ],
+   [
+    6,
+    140
+   ],
+   [
+    8,
+    70
+   ],
+   [
+    10,
+    210
+   ]
+  ]
+ },
+ "N045": {
+  "name": "Auto",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f697/512.gif",
+  "sha256": "efdde868f09ec9d9c81af1ce097247e567777316653dff0cd8caced7289a3c92",
+  "frames": [
+   5264,
+   5265,
+   5266,
+   5267,
+   5268,
+   5269,
+   5270,
+   5271,
+   5272,
+   5273,
+   5274,
+   5275
+  ],
+  "delay": 170,
+  "compact": [
+   [
+    1,
+    680
+   ],
+   [
+    4,
+    170
+   ],
+   [
+    5,
+    170
+   ],
+   [
+    6,
+    170
+   ],
+   [
+    7,
+    340
+   ],
+   [
+    10,
+    510
+   ]
+  ]
+ },
+ "N046": {
+  "name": "Nachdenken",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f914/512.gif",
+  "sha256": "cc4b16879b5f7264a37d7000783776b817b2f8f9e8084672c01d0849ab1bd27c",
+  "frames": [
+   5276,
+   5277,
+   5278,
+   5279,
+   5280,
+   5281,
+   5282,
+   5283,
+   5284,
+   5285,
+   5286,
+   5287
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    1,
+    450
+   ],
+   [
+    4,
+    450
+   ],
+   [
+    6,
+    150
+   ],
+   [
+    7,
+    150
+   ],
+   [
+    8,
+    300
+   ],
+   [
+    10,
+    300
+   ]
+  ]
+ },
+ "N047": {
+  "name": "Umarmung",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f917/512.gif",
+  "sha256": "b3a18d1c3d0a57eee92008a11ce22e9a92a989f763fe2dd6818cc934a875c4fa",
+  "frames": [
+   5288,
+   5289,
+   5290,
+   5291,
+   5292,
+   5293,
+   5294,
+   5295,
+   5296,
+   5297,
+   5298,
+   5299
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    1,
+    450
+   ],
+   [
+    3,
+    150
+   ],
+   [
+    5,
+    450
+   ],
+   [
+    7,
+    300
+   ],
+   [
+    9,
+    150
+   ],
+   [
+    10,
+    300
+   ]
+  ]
+ },
+ "N048": {
+  "name": "Begeistert",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f929/512.gif",
+  "sha256": "3a057adcb1fba20116436fb1892da7bade652a16039fa5bee74cdf15f075bec5",
+  "frames": [
+   5300,
+   5301,
+   5302,
+   5303,
+   5304,
+   5305,
+   5306,
+   5307,
+   5308,
+   5309,
+   5310,
+   5311
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    0,
+    150
+   ],
+   [
+    1,
+    300
+   ],
+   [
+    3,
+    150
+   ],
+   [
+    5,
+    450
+   ],
+   [
+    7,
+    300
+   ],
+   [
+    10,
+    450
+   ]
+  ]
+ },
+ "N049": {
+  "name": "Verblüfft",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f92f/512.gif",
+  "sha256": "021a790d5e4f989cbf59cdf83180de6cd80de4dc3cca7666a3bb33a81da97342",
+  "frames": [
+   5312,
+   5313,
+   5314,
+   5315,
+   5316,
+   5317,
+   5318,
+   5319,
+   5320,
+   5321,
+   5322,
+   5323
+  ],
+  "delay": 218,
+  "compact": [
+   [
+    0,
+    218
+   ],
+   [
+    1,
+    218
+   ],
+   [
+    3,
+    654
+   ],
+   [
+    5,
+    436
+   ],
+   [
+    7,
+    436
+   ],
+   [
+    10,
+    654
+   ]
+  ]
+ },
+ "N050": {
+  "name": "Verliebt",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f970/512.gif",
+  "sha256": "dbc83ab33b00227d6c7044b9507f9cf7c90493772bd262b0569ccc697f8a62e1",
+  "frames": [
+   5324,
+   5325,
+   5326,
+   5327,
+   5328,
+   5329,
+   5330,
+   5331,
+   5332,
+   5333,
+   5334,
+   5335
+  ],
+  "delay": 122,
+  "compact": [
+   [
+    0,
+    122
+   ],
+   [
+    1,
+    244
+   ],
+   [
+    3,
+    122
+   ],
+   [
+    4,
+    244
+   ],
+   [
+    7,
+    366
+   ],
+   [
+    10,
+    366
+   ]
+  ]
+ },
+ "N051": {
+  "name": "Gähnen",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f971/512.gif",
+  "sha256": "3bd1d7db24916f7ceaf7bb62b2e8290f69eee494e5e14d3d2e325272800ac829",
+  "frames": [
+   5336,
+   5337,
+   5338,
+   5339,
+   5340,
+   5341,
+   5342,
+   5343,
+   5344,
+   5345,
+   5346,
+   5347
+  ],
+  "delay": 178,
+  "compact": [
+   [
+    0,
+    356
+   ],
+   [
+    2,
+    178
+   ],
+   [
+    4,
+    534
+   ],
+   [
+    6,
+    356
+   ],
+   [
+    8,
+    178
+   ],
+   [
+    10,
+    534
+   ]
+  ]
+ },
+ "N052": {
+  "name": "Party",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f973/512.gif",
+  "sha256": "ed5fe5ed4b9f79aa558c263a83d00986e8dced828b244a3265f4ab684425a777",
+  "frames": [
+   5348,
+   5349,
+   5350,
+   5351,
+   5352,
+   5353,
+   5354,
+   5355,
+   5356,
+   5357,
+   5358,
+   5359
+  ],
+  "delay": 135,
+  "compact": [
+   [
+    1,
+    405
+   ],
+   [
+    3,
+    135
+   ],
+   [
+    5,
+    405
+   ],
+   [
+    8,
+    405
+   ],
+   [
+    10,
+    135
+   ],
+   [
+    11,
+    135
+   ]
+  ]
+ },
+ "N053": {
+  "name": "Kalt",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f976/512.gif",
+  "sha256": "924498f92dc5a614815e356055d62c20cac33beca10293d6877319cca1f59ceb",
+  "frames": [
+   5360,
+   5361,
+   5362,
+   5363,
+   5364,
+   5365,
+   5366,
+   5367,
+   5368,
+   5369,
+   5370,
+   5371
+  ],
+  "delay": 152,
+  "compact": [
+   [
+    0,
+    304
+   ],
+   [
+    3,
+    608
+   ],
+   [
+    6,
+    304
+   ],
+   [
+    8,
+    304
+   ],
+   [
+    10,
+    152
+   ],
+   [
+    11,
+    152
+   ]
+  ]
+ },
+ "N054": {
+  "name": "Fuchs",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f98a/512.gif",
+  "sha256": "0168e9d6a998bfa21aa54360025c318b0984187989b3a3d0969cd6a40f93c58d",
+  "frames": [
+   5372,
+   5373,
+   5374,
+   5375,
+   5376,
+   5377,
+   5378,
+   5379,
+   5380,
+   5381,
+   5382,
+   5383
+  ],
+  "delay": 158,
+  "compact": [
+   [
+    0,
+    316
+   ],
+   [
+    2,
+    316
+   ],
+   [
+    4,
+    316
+   ],
+   [
+    6,
+    158
+   ],
+   [
+    7,
+    316
+   ],
+   [
+    10,
+    474
+   ]
+  ]
+ },
+ "N055": {
+  "name": "Schmetterling",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif",
+  "sha256": "3b1b5b66649f02ce751f341eb38e471917656dfec1983698ffc3ee1ddde9c385",
+  "frames": [
+   5384,
+   5385,
+   5386,
+   5387,
+   5388,
+   5389,
+   5390,
+   5391,
+   5392,
+   5393,
+   5394,
+   5395
+  ],
+  "delay": 210,
+  "compact": [
+   [
+    0,
+    420
+   ],
+   [
+    3,
+    630
+   ],
+   [
+    5,
+    210
+   ],
+   [
+    7,
+    630
+   ],
+   [
+    9,
+    420
+   ],
+   [
+    11,
+    210
+   ]
+  ]
+ },
+ "N056": {
+  "name": "Kaffee",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2615/512.gif",
+  "sha256": "e76e9c36cf811185bba70d2a3fee4dc0d5f8e47bfbc44014ab5c93b03363cba5",
+  "frames": [
+   5396,
+   5397,
+   5398,
+   5399,
+   5400,
+   5401,
+   5402,
+   5403,
+   5404,
+   5405,
+   5406,
+   5407
+  ],
+  "delay": 152,
+  "compact": [
+   [
+    1,
+    456
+   ],
+   [
+    3,
+    152
+   ],
+   [
+    5,
+    456
+   ],
+   [
+    7,
+    152
+   ],
+   [
+    8,
+    152
+   ],
+   [
+    10,
+    456
+   ]
+  ]
+ },
+ "N057": {
+  "name": "Fußball",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/26bd/512.gif",
+  "sha256": "3dd3cd27e8688bf658b295cc2c9896798e2d63c0906b766819c1ab339f6cee8e",
+  "frames": [
+   5408,
+   5409,
+   5410,
+   5411,
+   5412,
+   5413,
+   5414,
+   5415,
+   5416,
+   5417,
+   5418,
+   5419
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    0,
+    150
+   ],
+   [
+    1,
+    150
+   ],
+   [
+    3,
+    450
+   ],
+   [
+    5,
+    150
+   ],
+   [
+    6,
+    300
+   ],
+   [
+    9,
+    600
+   ]
+  ]
+ },
+ "N058": {
+  "name": "Flugzeug",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2708/512.gif",
+  "sha256": "0ef05e664fac24ad990d8a6d96f29b95e1e1375f377edbb6eec3c734e2f9d944",
+  "frames": [
+   5420,
+   5421,
+   5422,
+   5423,
+   5424,
+   5425,
+   5426,
+   5427,
+   5428,
+   5429,
+   5430,
+   5431
+  ],
+  "delay": 135,
+  "compact": [
+   [
+    1,
+    405
+   ],
+   [
+    4,
+    405
+   ],
+   [
+    6,
+    135
+   ],
+   [
+    7,
+    135
+   ],
+   [
+    8,
+    135
+   ],
+   [
+    10,
+    405
+   ]
+  ]
+ },
+ "N059": {
+  "name": "Glitzern",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif",
+  "sha256": "e598e4b90f9f6206ab6316defd43ef3305c14ebbb03840b09dca8f8685888261",
+  "frames": [
+   5432,
+   5433,
+   5434,
+   5435,
+   5436,
+   5437,
+   5438,
+   5439,
+   5440,
+   5441,
+   5442,
+   5443
+  ],
+  "delay": 152,
+  "compact": [
+   [
+    0,
+    304
+   ],
+   [
+    3,
+    456
+   ],
+   [
+    5,
+    152
+   ],
+   [
+    6,
+    304
+   ],
+   [
+    9,
+    456
+   ],
+   [
+    11,
+    152
+   ]
+  ]
+ },
+ "N060": {
+  "name": "Schneeflocke",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2744/512.gif",
+  "sha256": "194e21b52b08729ebebdbc6a5956a11c38e67aebadd4d87004a40ce47b323418",
+  "frames": [
+   5444,
+   5445,
+   5446,
+   5447,
+   5448,
+   5449,
+   5450,
+   5451,
+   5452,
+   5453,
+   5454,
+   5455
+  ],
+  "delay": 338,
+  "compact": [
+   [
+    0,
+    676
+   ],
+   [
+    2,
+    676
+   ],
+   [
+    4,
+    676
+   ],
+   [
+    6,
+    676
+   ],
+   [
+    8,
+    676
+   ],
+   [
+    10,
+    676
+   ]
+  ]
+ },
+ "N061": {
+  "name": "Herz",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2764/512.gif",
+  "sha256": "8558abf3f723b996ade7518dd405cf564e9cd17000161717cfa143c42d94323c",
+  "frames": [
+   5456,
+   5457,
+   5458,
+   5459,
+   5460,
+   5461,
+   5462,
+   5463,
+   5464,
+   5465,
+   5466,
+   5467
+  ],
+  "delay": 150,
+  "compact": [
+   [
+    0,
+    300
+   ],
+   [
+    3,
+    450
+   ],
+   [
+    5,
+    150
+   ],
+   [
+    6,
+    150
+   ],
+   [
+    8,
+    450
+   ],
+   [
+    10,
+    300
+   ]
+  ]
+ },
+ "N062": {
+  "name": "Stern",
+  "source": "https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif",
+  "sha256": "96c83285a1b4f1bdc1b61cab8f1a26b33fe820392d32f4dfce76f06923a012b5",
+  "frames": [
+   5468,
+   5469,
+   5470,
+   5471,
+   5472,
+   5473,
+   5474,
+   5475,
+   5476,
+   5477,
+   5478,
+   5479
+  ],
+  "delay": 182,
+  "compact": [
+   [
+    0,
+    182
+   ],
+   [
+    1,
+    182
+   ],
+   [
+    3,
+    546
+   ],
+   [
+    5,
+    546
+   ],
+   [
+    9,
+    546
+   ],
+   [
+    11,
+    182
+   ]
+  ]
+ },
+ "P001": {
+  "name": "Wütender Teufel",
+  "source": "raw16x/Angry Face with Horns.png",
+  "sha256": "95e8b3a5888648ebebd64d476281916afabb4ea3c600256ac05630343ccd5c91",
+  "frames": [
+   4009
+  ],
+  "delay": 65000
+ },
+ "P002": {
+  "name": "Strahlen",
+  "source": "raw16x/Beaming Face with Smiling Eyes.png",
+  "sha256": "a30856b2014fb9cdb5a4b4ebb8d4cc2467928cf1a711d514f55f50ec9a8e2e14",
+  "frames": [
+   4010
+  ],
+  "delay": 65000
+ },
+ "P003": {
+  "name": "Eiskalt",
+  "source": "raw16x/Cold Face.png",
+  "sha256": "46d3854ff253aae967f2f19501d58b5c80de4df1df6252041a7b6069406f8fd2",
+  "frames": [
+   4011
+  ],
+  "delay": 65000
+ },
+ "P004": {
+  "name": "Luftkuss",
+  "source": "raw16x/Face Blowing a Kiss.png",
+  "sha256": "877436bce785b03334ac6639def1a462bb18df90517130858908e309fd13b4b2",
+  "frames": [
+   4012
+  ],
+  "delay": 65000
+ },
+ "P005": {
+  "name": "Lecker",
+  "source": "raw16x/Face Savoring Food.png",
+  "sha256": "3f36eeae6aa3a543f4b957f5079a88dfb78797cd91933dc42025571731adb145",
+  "frames": [
+   4013
+  ],
+  "delay": 65000
+ },
+ "P006": {
+  "name": "Übelkeit",
+  "source": "raw16x/Face Vomiting.png",
+  "sha256": "9d41279226d01be57c6ef5fa92e3a33c0cdc36983d7c9b5c552db9e8d1ba0031",
+  "frames": [
+   4014
+  ],
+  "delay": 65000
+ },
+ "P007": {
+  "name": "Huch",
+  "source": "raw16x/Face with Hand Over Mouth.png",
+  "sha256": "d2788443cdf2348d1da4f4e4bbdb93cf8d12b9c8f5d191f5e4e7ae8abf3aea31",
+  "frames": [
+   4015
+  ],
+  "delay": 65000
+ },
+ "P008": {
+  "name": "Überrascht",
+  "source": "raw16x/Face with Open Eyes and Hand Over Mouth.png",
+  "sha256": "de43b80a79850d1b94f98f910824f1a7f3cfaf0873bbde1cc0f067815ddc26de",
+  "frames": [
+   4016
+  ],
+  "delay": 65000
+ },
+ "P009": {
+  "name": "Spicken",
+  "source": "raw16x/Face with Peeking Eye.png",
+  "sha256": "5b784ae37ce6839cd114a0e545bb0850274e9384c0b0cbb386b5467f57187750",
+  "frames": [
+   4017
+  ],
+  "delay": 65000
+ },
+ "P010": {
+  "name": "Skepsis",
+  "source": "raw16x/Face with Raised Eyebrow.png",
+  "sha256": "d8e969591d7dbf5ad792a9b47ff98f83eb7fe95fab72c3d59a9ce7b82cc7052f",
+  "frames": [
+   4018
+  ],
+  "delay": 65000
+ },
+ "P011": {
+  "name": "Freudentränen",
+  "source": "raw16x/Face with Tears of Joy.png",
+  "sha256": "655f79bc4d1065eda8de006b09a4c6089eaae33f5d06d86d35687b2442426360",
+  "frames": [
+   4019
+  ],
+  "delay": 65000
+ },
+ "P012": {
+  "name": "Zunge raus",
+  "source": "raw16x/Face with Tongue.png",
+  "sha256": "55bd892aa6b2c29295c84b7076259f224a5d4b698647330fc760fca6d59cd098",
+  "frames": [
+   4020
+  ],
+  "delay": 65000
+ },
+ "P013": {
+  "name": "Grinsen",
+  "source": "raw16x/Grinning Face with Smiling Eyes.png",
+  "sha256": "17615a9aa8d3f1b8038a56bf845fd1cb7f7620e7d7df520f1a400467ea5b389b",
+  "frames": [
+   4021
+  ],
+  "delay": 65000
+ },
+ "P014": {
+  "name": "Puh",
+  "source": "raw16x/Grinning Face with Sweat.png",
+  "sha256": "1ca61186a5948114b01e65b07a1f73ad6cd77309672976e99f8d13d7aeaa9ef7",
+  "frames": [
+   4022
+  ],
+  "delay": 65000
+ },
+ "P015": {
+  "name": "Lachanfall",
+  "source": "raw16x/Grinning Squinting Face.png",
+  "sha256": "a5d9b2f18dd9dd6e09ac29751a002f1cab6251fb3032b9de18ff27fff53ad570",
+  "frames": [
+   4023
+  ],
+  "delay": 65000
+ },
+ "P016": {
+  "name": "Hitze",
+  "source": "raw16x/Hot Face.png",
+  "sha256": "33f14c07fb6a47e1e5db3b75084cf5c0797395bd36d67d918570fd0fe6b953f3",
+  "frames": [
+   4024
+  ],
+  "delay": 65000
+ },
+ "P017": {
+  "name": "Augen zu und Kuss",
+  "source": "raw16x/Kissing Face with Closed Eyes.png",
+  "sha256": "950b722a0afa64c28186455f1e6d5f58df2b7bd46602dd798f2feb1f36e0eb97",
+  "frames": [
+   4025
+  ],
+  "delay": 65000
+ },
+ "P018": {
+  "name": "Kuss",
+  "source": "raw16x/Kissing Face.png",
+  "sha256": "96105be7cbb52ffdccbbff7371dfc4bf05b24419a02cc9f31710b68321fabb19",
+  "frames": [
+   4026
+  ],
+  "delay": 65000
+ },
+ "P019": {
+  "name": "Heulen",
+  "source": "raw16x/Loudly Crying Face.png",
+  "sha256": "1957b0395db3254d7bd3bb0f01fca98c7a272812507e36c2e7f5398098c08881",
+  "frames": [
+   4027
+  ],
+  "delay": 65000
+ },
+ "P020": {
+  "name": "Schmelzen",
+  "source": "raw16x/Melting Face.png",
+  "sha256": "c4496aead156241970e8873696a72c969d58a4044bc72c44e60221ce9edf01ab",
+  "frames": [
+   4028
+  ],
+  "delay": 65000
+ },
+ "P021": {
+  "name": "Geldgesicht",
+  "source": "raw16x/Money-Mouth Face.png",
+  "sha256": "85d9a7754f5cb51c18f770b8902f8d4662f7c8e366bf3783a3fbdc22bcbf65ec",
+  "frames": [
+   4029
+  ],
+  "delay": 65000
+ },
+ "P022": {
+  "name": "Flau im Magen",
+  "source": "raw16x/Nauseated Face.png",
+  "sha256": "52029e1b1411e4ee253bcc67865bceee6137b86f2026f2116a5d7501dc3a1204",
+  "frames": [
+   4030
+  ],
+  "delay": 65000
+ },
+ "P023": {
+  "name": "Neutral",
+  "source": "raw16x/Neutral Face.png",
+  "sha256": "10b852271adc15c460995f4523ef6efe232ffa1b1dfdbd955a94addd70e9c32a",
+  "frames": [
+   4031
+  ],
+  "delay": 65000
+ },
+ "P024": {
+  "name": "Lachkrampf",
+  "source": "raw16x/Rolling on the Floor Laughing.png",
+  "sha256": "fc77ddaac3cf0cb8dd4591a76be109b486fb7f5b8cdee8d4dec3ff1b48b67e88",
+  "frames": [
+   4032
+  ],
+  "delay": 65000
+ },
+ "P025": {
+  "name": "Salut",
+  "source": "raw16x/Saluting Face.png",
+  "sha256": "0f9742d27ba2d879919b912185a17460ad47779461cb88e01719037a91f6f470",
+  "frames": [
+   4033
+  ],
+  "delay": 65000
+ },
+ "P026": {
+  "name": "Psst",
+  "source": "raw16x/Shushing Face.png",
+  "sha256": "4475498bba5f350d2ac35b18da265b5af71ca078b70c73580ec36f497aa7e9cd",
+  "frames": [
+   4034
+  ],
+  "delay": 65000
+ },
+ "P027": {
+  "name": "Totenkopf und Knochen",
+  "source": "raw16x/Skull and Crossbones.png",
+  "sha256": "e89b985f35069386b10a58a5f0e08f2f8b1eb2fdbf256dcb0db23a9ee60facda",
+  "frames": [
+   4035
+  ],
+  "delay": 65000
+ },
+ "P028": {
+  "name": "Schädel",
+  "source": "raw16x/Skull.png",
+  "sha256": "48072077f18f836b1663d5ecdf34ae878c89bd11729d3d852bffb26d65f3b6d7",
+  "frames": [
+   4036
+  ],
+  "delay": 65000
+ },
+ "P029": {
+  "name": "Schlafen",
+  "source": "raw16x/Sleeping Face.png",
+  "sha256": "907c26cada6b354448a58550c7018cc6d47cb9ab14bf006b811e26876caf6e11",
+  "frames": [
+   4037
+  ],
+  "delay": 65000
+ },
+ "P030": {
+  "name": "Leichtes Lächeln",
+  "source": "raw16x/Slightly Smiling Face.png",
+  "sha256": "a13bcb57f2fd0381c389aa91df2fb60d34d643062aa819af252f001338853cea",
+  "frames": [
+   4038
+  ],
+  "delay": 65000
+ },
+ "P031": {
+  "name": "Heiligenschein",
+  "source": "raw16x/Smiling Face with Halo.png",
+  "sha256": "368402ee0180d7102c29f47b267601dfe4e9f417cea1c1b3f6bce1f2d7860dd2",
+  "frames": [
+   4039
+  ],
+  "delay": 65000
+ },
+ "P032": {
+  "name": "Herzaugen",
+  "source": "raw16x/Smiling Face with Heart-Eyes.png",
+  "sha256": "f8ad5179605b013ffc3949c6deb17b6b74900eab1048c7a6b446505444f17ab3",
+  "frames": [
+   4040
+  ],
+  "delay": 65000
+ },
+ "P033": {
+  "name": "Herzen",
+  "source": "raw16x/Smiling Face with Hearts.png",
+  "sha256": "7513722ee3473b9cf341c64b82b5a43aa17b5e9d6b3e4f283269a4074a86e170",
+  "frames": [
+   4041
+  ],
+  "delay": 65000
+ },
+ "P034": {
+  "name": "Frecher Teufel",
+  "source": "raw16x/Smiling Face with Horns.png",
+  "sha256": "430fe193c069afb339693b7276c1aaf0d106001da551d001422960cb599ea131",
+  "frames": [
+   4042
+  ],
+  "delay": 65000
+ },
+ "P035": {
+  "name": "Umarmung",
+  "source": "raw16x/Smiling Face with Open Hands.png",
+  "sha256": "133379d872b78cb5e13027803675dd5540fd592a2437e8bce1195efbc8f50ecb",
+  "frames": [
+   4043
+  ],
+  "delay": 65000
+ },
+ "P036": {
+  "name": "Lächeln",
+  "source": "raw16x/Smiling Face with Smiling Eyes.png",
+  "sha256": "5d4d3190dc8b6febea6104a21520d2629e108c56c462b9b248d9970cbb63bf15",
+  "frames": [
+   4044
+  ],
+  "delay": 65000
+ },
+ "P037": {
+  "name": "Sonnenbrille",
+  "source": "raw16x/Smiling Face with Sunglasses.png",
+  "sha256": "bb7094636f30d582991af28ab4a89b493d61ac18ffbaa7723e843ebece1eabb4",
+  "frames": [
+   4045
+  ],
+  "delay": 65000
+ },
+ "P038": {
+  "name": "Lächeln mit Träne",
+  "source": "raw16x/Smiling Face with Tear.png",
+  "sha256": "10d1d13e183b45348b410041d73856f8f4bec0b401e47c47549aa9154e26bd85",
+  "frames": [
+   4046
+  ],
+  "delay": 65000
+ },
+ "P039": {
+  "name": "Niesen",
+  "source": "raw16x/Sneezing Face.png",
+  "sha256": "c9b19db4e923f05dbc5c41084f639477b50c75568a47d0155817ce3bbfaa660f",
+  "frames": [
+   4047
+  ],
+  "delay": 65000
+ },
+ "P040": {
+  "name": "Frech",
+  "source": "raw16x/Squinting Face with Tongue.png",
+  "sha256": "4810cb006f704c7f0a91d278005dac92d9804ef384719c4ea3bcb1f5f1efe469",
+  "frames": [
+   4048
+  ],
+  "delay": 65000
+ },
+ "P041": {
+  "name": "Begeistert",
+  "source": "raw16x/Star-Struck.png",
+  "sha256": "bbb23b1ce3537b9cbea7760093d9b57634b2d1a26818a73ba43e98a749915592",
+  "frames": [
+   4049
+  ],
+  "delay": 65000
+ },
+ "P042": {
+  "name": "Nachdenken",
+  "source": "raw16x/Thinking Face.png",
+  "sha256": "fd7770a545acc80266221dced779da6aa3f42a29a4923671af15e05921c2fd8f",
+  "frames": [
+   4050
+  ],
+  "delay": 65000
+ },
+ "P043": {
+  "name": "Kopfstand",
+  "source": "raw16x/Upside-Down Face.png",
+  "sha256": "3e162c705927a0d6ae86462ce6ddd954b383eed78105c287e814963ab9b555d0",
+  "frames": [
+   4051
+  ],
+  "delay": 65000
+ },
+ "P044": {
+  "name": "Freches Zwinkern",
+  "source": "raw16x/Winking Face with Tongue.png",
+  "sha256": "48f580385cc88f4fc21da3568deb2ec9ffbfda2b4059cd2a57ab1c9c310ce2e6",
+  "frames": [
+   4052
+  ],
+  "delay": 65000
+ },
+ "P045": {
+  "name": "Zwinkern",
+  "source": "raw16x/Winking Face.png",
+  "sha256": "07bdd6ec50dfba3361f77c4a5e9e0f58ffb9f4ffe555b2b979ef6d24ac4b04fb",
+  "frames": [
+   4053
+  ],
+  "delay": 65000
+ },
+ "P046": {
+  "name": "Albern",
+  "source": "raw16x/Zany Face.png",
+  "sha256": "f2a67f67d950a252f65bcfc4ccc27271ae63f050bca21fc8c4edd197a8983dbf",
+  "frames": [
+   4054
+  ],
+  "delay": 65000
+ },
+ "P047": {
+  "name": "Schweigen",
+  "source": "raw16x/Zipper-Mouth Face.png",
+  "sha256": "7291e23b98c12c43966465f92946fb0eebcbc6a24eaae62512e3825b6114754d",
+  "frames": [
+   4055
+  ],
+  "delay": 65000
+ },
+ "S001": {
+  "name": "Achtung",
+  "source": "ui/alert-bubble-16px_strip9.png",
+  "sha256": "368d86ac2f5c3b09d61639dbc23bd1e59849674efdaa023eee01f0d1cdb10e3c",
+  "frames": [
+   4056,
+   4057,
+   4058,
+   4059,
+   4060,
+   4061,
+   4062,
+   4063,
+   4064
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    7,
+    240
+   ]
+  ]
+ },
+ "S002": {
+  "name": "Frage",
+  "source": "ui/question-bubble-16px_strip9.png",
+  "sha256": "b98e2394086a677f846e3b80d47d0fc512affca49f7e4629d0fb074b91fc832e",
+  "frames": [
+   4065,
+   4066,
+   4067,
+   4068,
+   4069,
+   4070,
+   4071,
+   4072,
+   4073
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    7,
+    480
+   ]
+  ]
+ },
+ "S003": {
+  "name": "Erledigt",
+  "source": "ui/checkmark-16px_strip10.png",
+  "sha256": "a625b7addc6a036db43a5ccd1cd5ac7ea71c89efc1188ddcca1926d680710bfb",
+  "frames": [
+   4074,
+   4075,
+   4076,
+   4077,
+   4078,
+   4079,
+   4080,
+   4081,
+   4082,
+   4083
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    240
+   ]
+  ]
+ },
+ "S004": {
+  "name": "Kreuz",
+  "source": "ui/cross-16px_strip10.png",
+  "sha256": "ea27e785ccdd8c22e90264b8dba66b1520eb2ed19158de4064a68f86d9e98b76",
+  "frames": [
+   4084,
+   4085,
+   4086,
+   4087,
+   4088,
+   4089,
+   4090,
+   4091,
+   4092,
+   4093
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    240
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    240
+   ]
+  ]
+ },
+ "S005": {
+  "name": "Herzschlag",
+  "source": "ui/heartbeat-16px_strip8.png",
+  "sha256": "d2c0b6a73debfc157e2f2a11aed1a7f670649ae28e905b6cd2677dbcbcbbfada",
+  "frames": [
+   4094,
+   4095,
+   4096,
+   4097,
+   4098,
+   4099,
+   4100,
+   4101
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S006": {
+  "name": "Laden",
+  "source": "ui/loading-spinner-16px_strip8.png",
+  "sha256": "c1fdee97b17d4de3982da3b8293f98fb2032e264aa4fd271360c2160677fad1e",
+  "frames": [
+   4102,
+   4103,
+   4104,
+   4105,
+   4106,
+   4107,
+   4108,
+   4109
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    6,
+    360
+   ]
+  ]
+ },
+ "S007": {
+  "name": "Pfeil",
+  "source": "ui/arrow-indicator-16px_strip7.png",
+  "sha256": "a2497fc4ef43650030254940e9b76c41bbcae54460ad69e03bef28a8f3d8b2cb",
+  "frames": [
+   4110,
+   4111,
+   4112,
+   4113,
+   4114,
+   4115,
+   4116
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    240
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ]
+  ]
+ },
+ "S008": {
+  "name": "Aufstieg",
+  "source": "ui/level-up-16px_strip12.png",
+  "sha256": "52292be32c4c0a4a773ce8c62e977d7b35cec4dd7c18cabba51ef433c1a79d59",
+  "frames": [
+   4117,
+   4118,
+   4119,
+   4120,
+   4121,
+   4122,
+   4123,
+   4124,
+   4125,
+   4126,
+   4127,
+   4128
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    10,
+    360
+   ]
+  ]
+ },
+ "S009": {
+  "name": "Ziel",
+  "source": "ui/target-marker-16px_strip8.png",
+  "sha256": "038a6ffe39efbbeb39c849d64185c5e3d2578b5f8aa835dfef2d6cce2804ac0f",
+  "frames": [
+   4129,
+   4130,
+   4131,
+   4132,
+   4133,
+   4134,
+   4135,
+   4136
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S010": {
+  "name": "Regen",
+  "source": "weather/rain-16px_strip16.png",
+  "sha256": "f0e6025d14533f900b8ef42cfbeba974264514958b3dd091200723fe59f3856b",
+  "frames": [
+   4137,
+   4138,
+   4139,
+   4140,
+   4141,
+   4142,
+   4143,
+   4144,
+   4145,
+   4146,
+   4147,
+   4148,
+   4149,
+   4150,
+   4151,
+   4152
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    240
+   ],
+   [
+    11,
+    360
+   ],
+   [
+    14,
+    360
+   ]
+  ]
+ },
+ "S011": {
+  "name": "Regentropfen",
+  "source": "weather/rain-splash-16px_strip8.png",
+  "sha256": "28c208361b515ee0b5ea1eeb5c49c3a5543eb16000fea9da4831f975d73de1ed",
+  "frames": [
+   4153,
+   4154,
+   4155,
+   4156,
+   4157,
+   4158,
+   4159,
+   4160
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    2,
+    360
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S012": {
+  "name": "Gewitter",
+  "source": "weather/lightning-16px_strip9.png",
+  "sha256": "ae6f3ef0a920bd73b3047e7e7ddc67dd152f4c5ce5a417ee5085b8da25a9d417",
+  "frames": [
+   4161,
+   4162,
+   4163,
+   4164,
+   4165,
+   4166,
+   4167,
+   4168,
+   4169
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    240
+   ]
+  ]
+ },
+ "S013": {
+  "name": "Schnee",
+  "source": "weather/snow-16px_strip16.png",
+  "sha256": "1b96356b26b5d4fc45c05052f27d74d736020618644d6e5a599ef99378180955",
+  "frames": [
+   4170,
+   4171,
+   4172,
+   4173,
+   4174,
+   4175,
+   4176,
+   4177,
+   4178,
+   4179,
+   4180,
+   4181,
+   4182,
+   4183,
+   4184,
+   4185
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    9,
+    360
+   ],
+   [
+    12,
+    360
+   ],
+   [
+    14,
+    240
+   ]
+  ]
+ },
+ "S014": {
+  "name": "Herbstlaub",
+  "source": "weather/falling-leaves-16px_strip16.png",
+  "sha256": "e254376f6c0c1585b3485d88fb2fed68975be6e5cd46add156e5ac6ebc8b2790",
+  "frames": [
+   4186,
+   4187,
+   4188,
+   4189,
+   4190,
+   4191,
+   4192,
+   4193,
+   4194,
+   4195,
+   4196,
+   4197,
+   4198,
+   4199,
+   4200,
+   4201
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    240
+   ],
+   [
+    11,
+    360
+   ],
+   [
+    14,
+    360
+   ]
+  ]
+ },
+ "S015": {
+  "name": "Wolke",
+  "source": "weather/cloud-16px_strip12.png",
+  "sha256": "4fed282f1b77f7ebb07695b80bc6bf2a0a69d8227d7cc130ccde29584f0ca6ed",
+  "frames": [
+   4202,
+   4203,
+   4204,
+   4205,
+   4206,
+   4207,
+   4208,
+   4209,
+   4210,
+   4211,
+   4212,
+   4213
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    7,
+    240
+   ],
+   [
+    10,
+    360
+   ]
+  ]
+ },
+ "S016": {
+  "name": "Windstoß",
+  "source": "weather/wind-gust-16px_strip12.png",
+  "sha256": "1408f07a2656258a713b0b01e70f887cdeb92b3b48f419503e1f7f9f66919389",
+  "frames": [
+   4214,
+   4215,
+   4216,
+   4217,
+   4218,
+   4219,
+   4220,
+   4221,
+   4222,
+   4223,
+   4224,
+   4225
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    7,
+    360
+   ],
+   [
+    9,
+    120
+   ],
+   [
+    10,
+    240
+   ]
+  ]
+ },
+ "S017": {
+  "name": "Glühwürmchen",
+  "source": "weather/fireflies-16px_strip16.png",
+  "sha256": "d72ce021ae3a0f2631f1acd8eb7742c2d8f46653ca9f15e40079bccc5f95d263",
+  "frames": [
+   4226,
+   4227,
+   4228,
+   4229,
+   4230,
+   4231,
+   4232,
+   4233,
+   4234,
+   4235,
+   4236,
+   4237,
+   4238,
+   4239,
+   4240,
+   4241
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    6,
+    240
+   ],
+   [
+    9,
+    360
+   ],
+   [
+    11,
+    120
+   ],
+   [
+    13,
+    480
+   ]
+  ]
+ },
+ "S018": {
+  "name": "Blasen",
+  "source": "weather/bubbles-16px_strip16.png",
+  "sha256": "be43d07476fe7d09a22e5f882132b6f6a54f2c598e294924774fe0b2da21e079",
+  "frames": [
+   4242,
+   4243,
+   4244,
+   4245,
+   4246,
+   4247,
+   4248,
+   4249,
+   4250,
+   4251,
+   4252,
+   4253,
+   4254,
+   4255,
+   4256,
+   4257
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    2,
+    360
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    8,
+    360
+   ],
+   [
+    11,
+    360
+   ],
+   [
+    14,
+    360
+   ]
+  ]
+ },
+ "S019": {
+  "name": "Fledermaus",
+  "source": "creatures/bat-16px_strip8.png",
+  "sha256": "017980ff8cfa66a141766741b5ba21b0405a7664f5085b2f3c43f3bc78c6c130",
+  "frames": [
+   4258,
+   4259,
+   4260,
+   4261,
+   4262,
+   4263,
+   4264,
+   4265
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S020": {
+  "name": "Schleim",
+  "source": "creatures/slime-16px_strip10.png",
+  "sha256": "6b46931c7ca21863542bad42c91cd7bf65f1ae9c6fce4eadde5f489439ade256",
+  "frames": [
+   4266,
+   4267,
+   4268,
+   4269,
+   4270,
+   4271,
+   4272,
+   4273,
+   4274,
+   4275
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    240
+   ]
+  ]
+ },
+ "S021": {
+  "name": "Geist",
+  "source": "creatures/ghost-16px_strip12.png",
+  "sha256": "910431a6f500d9aaefc85a1523c449bb863e07173aa0ee41a0f97654b025dc0d",
+  "frames": [
+   4276,
+   4277,
+   4278,
+   4279,
+   4280,
+   4281,
+   4282,
+   4283,
+   4284,
+   4285,
+   4286,
+   4287
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    9,
+    240
+   ],
+   [
+    11,
+    120
+   ]
+  ]
+ },
+ "S022": {
+  "name": "Biene",
+  "source": "creatures/bee-16px_strip8.png",
+  "sha256": "eb135c323074eba75f9420ab37bf2c056d361aa19a4535ab7d1125a827d30915",
+  "frames": [
+   4288,
+   4289,
+   4290,
+   4291,
+   4292,
+   4293,
+   4294,
+   4295
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S023": {
+  "name": "Fisch",
+  "source": "creatures/fish-16px_strip8.png",
+  "sha256": "72b2c88b26e25966ab5c567b4b15b8186cdcd5d465c4d4e007a01e61b2c0db63",
+  "frames": [
+   4296,
+   4297,
+   4298,
+   4299,
+   4300,
+   4301,
+   4302,
+   4303
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S024": {
+  "name": "Vogel",
+  "source": "creatures/bird-16px_strip8.png",
+  "sha256": "c7414010ed04a2d50cfcc956d57f0873ea604937487cef7d1d480c5bb6b3724e",
+  "frames": [
+   4304,
+   4305,
+   4306,
+   4307,
+   4308,
+   4309,
+   4310,
+   4311
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S025": {
+  "name": "Spinne",
+  "source": "creatures/spider-16px_strip12.png",
+  "sha256": "79680225329f3c99bc7a24a94796010e140aa1a698a4db3ae44a99edd3e5ae19",
+  "frames": [
+   4312,
+   4313,
+   4314,
+   4315,
+   4316,
+   4317,
+   4318,
+   4319,
+   4320,
+   4321,
+   4322,
+   4323
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    7,
+    360
+   ],
+   [
+    9,
+    120
+   ],
+   [
+    10,
+    240
+   ]
+  ]
+ },
+ "S026": {
+  "name": "Käfer",
+  "source": "creatures/beetle-16px_strip8.png",
+  "sha256": "0cd19caed0471533fd738cc0702b6b96f90b7d72de50e9a7b247e0a1c3088879",
+  "frames": [
+   4324,
+   4325,
+   4326,
+   4327,
+   4328,
+   4329,
+   4330,
+   4331
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S027": {
+  "name": "Feuerball",
+  "source": "magic/fireball-16px_strip8.png",
+  "sha256": "4708a232908e488b4c3321a16b220ca96538c3ff591db34629689916877660a5",
+  "frames": [
+   4332,
+   4333,
+   4334,
+   4335,
+   4336,
+   4337,
+   4338,
+   4339
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S028": {
+  "name": "Eissplitter",
+  "source": "magic/ice-shard-16px_strip8.png",
+  "sha256": "9106aff159417cbe104078c5aada3041a0afb8f0512deb351b295165ffd5bab1",
+  "frames": [
+   4340,
+   4341,
+   4342,
+   4343,
+   4344,
+   4345,
+   4346,
+   4347
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S029": {
+  "name": "Energiekugel",
+  "source": "magic/energy-orb-16px_strip8.png",
+  "sha256": "ac22e9a4b60950522d0512b3eaf5b1132f61edf696a0ed8596244b0e18d6638a",
+  "frames": [
+   4348,
+   4349,
+   4350,
+   4351,
+   4352,
+   4353,
+   4354,
+   4355
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S030": {
+  "name": "Blitzeinschlag",
+  "source": "magic/lightning-strike-16px_strip8.png",
+  "sha256": "ba01d19f05ce8d3b889e2e130551d762c866f6c75760b713b157df28c64664d2",
+  "frames": [
+   4356,
+   4357,
+   4358,
+   4359,
+   4360,
+   4361,
+   4362,
+   4363
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    6,
+    360
+   ]
+  ]
+ },
+ "S031": {
+  "name": "Giftwolke",
+  "source": "magic/poison-cloud-16px_strip8.png",
+  "sha256": "97e2b882b78ad06d94839374c439eac6720843af3bbf68aeb8d84afc7f63a3f8",
+  "frames": [
+   4364,
+   4365,
+   4366,
+   4367,
+   4368,
+   4369,
+   4370,
+   4371
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S032": {
+  "name": "Heilung",
+  "source": "magic/healing-aura-16px_strip8.png",
+  "sha256": "61936a9891eb6cac019d8ce661f903d8cc2f43142257f483835fa1fd755d97b9",
+  "frames": [
+   4372,
+   4373,
+   4374,
+   4375,
+   4376,
+   4377,
+   4378,
+   4379
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    240
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S033": {
+  "name": "Schutzblase",
+  "source": "magic/shield-bubble-16px_strip12.png",
+  "sha256": "5c0a99b4de1979f55068ce6140df25e953f7c211f8744df54b3566c4255ece52",
+  "frames": [
+   4380,
+   4381,
+   4382,
+   4383,
+   4384,
+   4385,
+   4386,
+   4387,
+   4388,
+   4389,
+   4390,
+   4391
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    3,
+    360
+   ],
+   [
+    6,
+    360
+   ],
+   [
+    8,
+    240
+   ],
+   [
+    10,
+    120
+   ],
+   [
+    11,
+    120
+   ]
+  ]
+ },
+ "S034": {
+  "name": "Portal",
+  "source": "magic/portal-16px_strip8.png",
+  "sha256": "6f80994378cdc20b36f7e092872dff2eb4465d382c287db6d1688f638ed3a0e1",
+  "frames": [
+   4392,
+   4393,
+   4394,
+   4395,
+   4396,
+   4397,
+   4398,
+   4399
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S035": {
+  "name": "Teleport",
+  "source": "magic/teleport-16px_strip12.png",
+  "sha256": "0fb3f94bb2dafdea256f38870800a41b7f4d80662a71a913f9ccf8ee5c6050a6",
+  "frames": [
+   4400,
+   4401,
+   4402,
+   4403,
+   4404,
+   4405,
+   4406,
+   4407,
+   4408,
+   4409,
+   4410,
+   4411
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    4,
+    480
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    10,
+    360
+   ]
+  ]
+ },
+ "S036": {
+  "name": "Münze",
+  "source": "pickups/coin-16px_strip8.png",
+  "sha256": "93fcce0ae03f0ce87978c4236d67b3575dd72816823a93948a7b3f4470449c40",
+  "frames": [
+   4412,
+   4413,
+   4414,
+   4415,
+   4416,
+   4417,
+   4418,
+   4419
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S037": {
+  "name": "Kristall",
+  "source": "pickups/gem-16px_strip8.png",
+  "sha256": "db682a96e254987324f297904f889a2101be2c67f490bd22e1ac99b174bafe1a",
+  "frames": [
+   4420,
+   4421,
+   4422,
+   4423,
+   4424,
+   4425,
+   4426,
+   4427
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S038": {
+  "name": "Herz",
+  "source": "pickups/heart-16px_strip5.png",
+  "sha256": "01417728a111b59a4521669f713f04c1813b81b3a9838acb753ac0909b6a2114",
+  "frames": [
+   4428,
+   4429,
+   4430,
+   4431,
+   4432
+  ],
+  "delay": 120
+ },
+ "S039": {
+  "name": "Schlüssel",
+  "source": "pickups/key-16px_strip8.png",
+  "sha256": "6ae69f30011684c36af870d5678eb0fca74120f13cdef4f3faf6e991342b02c1",
+  "frames": [
+   4433,
+   4434,
+   4435,
+   4436,
+   4437,
+   4438,
+   4439,
+   4440
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S040": {
+  "name": "Stern",
+  "source": "pickups/star-16px_strip10.png",
+  "sha256": "789f175a2e43d94f4c43069899bc8bdd038c48bf49de5bfe26818b9945cb6857",
+  "frames": [
+   4441,
+   4442,
+   4443,
+   4444,
+   4445,
+   4446,
+   4447,
+   4448,
+   4449,
+   4450
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    240
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ],
+   [
+    8,
+    240
+   ]
+  ]
+ },
+ "S041": {
+  "name": "Trank",
+  "source": "pickups/potion-16px_strip8.png",
+  "sha256": "76271c5c5d27e5d60982f8fff2ad16837f15a1233da3efaf33463da011a0509f",
+  "frames": [
+   4451,
+   4452,
+   4453,
+   4454,
+   4455,
+   4456,
+   4457,
+   4458
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    6,
+    360
+   ]
+  ]
+ },
+ "S042": {
+  "name": "Schatztruhe",
+  "source": "pickups/chest-16px_strip10.png",
+  "sha256": "62da1ff877563bdf2b1a80a0a035b341be0798c85933c97e689d09f8dab67ac0",
+  "frames": [
+   4459,
+   4460,
+   4461,
+   4462,
+   4463,
+   4464,
+   4465,
+   4466,
+   4467,
+   4468
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    8,
+    360
+   ]
+  ]
+ },
+ "S043": {
+  "name": "Schild",
+  "source": "pickups/shield-16px_strip8.png",
+  "sha256": "41043ff1489924695a9212e18b3273f67f02328d811c6c8af6fd4810c6c1440b",
+  "frames": [
+   4469,
+   4470,
+   4471,
+   4472,
+   4473,
+   4474,
+   4475,
+   4476
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S044": {
+  "name": "Blitz",
+  "source": "pickups/lightning-16px_strip8.png",
+  "sha256": "68881fe08718a5eb5a51522e65a68105ea0a9c3391c4c395fecd12bb661cdcb2",
+  "frames": [
+   4477,
+   4478,
+   4479,
+   4480,
+   4481,
+   4482,
+   4483,
+   4484
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S045": {
+  "name": "Lebenskugel",
+  "source": "pickups/life-orb-16px_strip8.png",
+  "sha256": "1d83e171fbc1d8bec86506898e1385661f3d92055def91465bf51066cb69c493",
+  "frames": [
+   4485,
+   4486,
+   4487,
+   4488,
+   4489,
+   4490,
+   4491,
+   4492
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S046": {
+  "name": "Explosion",
+  "source": "effects/explosion-16px_strip10.png",
+  "sha256": "43114705ec16e4fe89dfcf769114aec1392dd5d03cc549f1305dca6ab70894b2",
+  "frames": [
+   4493,
+   4494,
+   4495,
+   4496,
+   4497,
+   4498,
+   4499,
+   4500,
+   4501,
+   4502
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    240
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    8,
+    360
+   ]
+  ]
+ },
+ "S047": {
+  "name": "Rauch",
+  "source": "effects/smoke-puff-16px_strip8.png",
+  "sha256": "c1358ee4c6c37966c3d2a59f0cbc3145900661bc91b9a2fd6c5c1c27dcb37634",
+  "frames": [
+   4503,
+   4504,
+   4505,
+   4506,
+   4507,
+   4508,
+   4509,
+   4510
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    240
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S048": {
+  "name": "Staub",
+  "source": "effects/landing-dust-16px_strip7.png",
+  "sha256": "3fbbc3cf0d0e3efc85f624b0834070dc7a1caa6dbd4fcef846eabbda39eb746b",
+  "frames": [
+   4511,
+   4512,
+   4513,
+   4514,
+   4515,
+   4516,
+   4517
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ]
+  ]
+ },
+ "S049": {
+  "name": "Funken",
+  "source": "effects/hit-spark-16px_strip6.png",
+  "sha256": "c0f80156da3d4794ef7ce98e2e1c997cfb9e0fe9f008b1b448ff35ea13333e77",
+  "frames": [
+   4518,
+   4519,
+   4520,
+   4521,
+   4522,
+   4523
+  ],
+  "delay": 120
+ },
+ "S050": {
+  "name": "Feuer",
+  "source": "effects/fire-16px_strip8.png",
+  "sha256": "97a609ee5a591c56d549ab4c9b766e0af86999c0fbd7c1882c73d878fa85f431",
+  "frames": [
+   4524,
+   4525,
+   4526,
+   4527,
+   4528,
+   4529,
+   4530,
+   4531
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S051": {
+  "name": "Wasserspritzer",
+  "source": "effects/water-splash-16px_strip9.png",
+  "sha256": "b495d8c3384fa95b17ebbdfcc40a1394a09786d38b021c4f4a56c33f930f3fd8",
+  "frames": [
+   4532,
+   4533,
+   4534,
+   4535,
+   4536,
+   4537,
+   4538,
+   4539,
+   4540
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    7,
+    360
+   ]
+  ]
+ },
+ "S052": {
+  "name": "Glitzern",
+  "source": "effects/magic-sparkle-16px_strip8.png",
+  "sha256": "80a02fbb4be27c444d102be8bb785ffe6fced402d554d5fb419fc60d9c765fa8",
+  "frames": [
+   4541,
+   4542,
+   4543,
+   4544,
+   4545,
+   4546,
+   4547,
+   4548
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S053": {
+  "name": "Schwert",
+  "source": "items/sword-16px_strip8.png",
+  "sha256": "dabfc03613c18d36a33f2f668237ff877c568782c39648848a3c7b918b0d3eef",
+  "frames": [
+   4549,
+   4550,
+   4551,
+   4552,
+   4553,
+   4554,
+   4555,
+   4556
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S054": {
+  "name": "Axt",
+  "source": "items/axe-16px_strip8.png",
+  "sha256": "833e15151fdf8ce37e04c82bf035af562b9462157f5dce566d5c707dd98d3631",
+  "frames": [
+   4557,
+   4558,
+   4559,
+   4560,
+   4561,
+   4562,
+   4563,
+   4564
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    360
+   ]
+  ]
+ },
+ "S055": {
+  "name": "Bogen",
+  "source": "items/bow-16px_strip8.png",
+  "sha256": "717e1377fbe61e4c40cf7b1e91387f457e4470da1ff8bb04ccf037a6e17fa026",
+  "frames": [
+   4565,
+   4566,
+   4567,
+   4568,
+   4569,
+   4570,
+   4571,
+   4572
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S056": {
+  "name": "Zauberstab",
+  "source": "items/magic-staff-16px_strip8.png",
+  "sha256": "e3578def39e272f5f8fda02080580f18fa7519df045b19766637ea955eca58c4",
+  "frames": [
+   4573,
+   4574,
+   4575,
+   4576,
+   4577,
+   4578,
+   4579,
+   4580
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S057": {
+  "name": "Helm",
+  "source": "items/helmet-16px_strip8.png",
+  "sha256": "9c094904d167f0400d086d63aa10a413faccb803becd305958ae42be2a4bb4f9",
+  "frames": [
+   4581,
+   4582,
+   4583,
+   4584,
+   4585,
+   4586,
+   4587,
+   4588
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    360
+   ]
+  ]
+ },
+ "S058": {
+  "name": "Rüstung",
+  "source": "items/chest-armor-16px_strip8.png",
+  "sha256": "a65b55207d7c54c379bfa1acda5bd329a1426233026bef024e2c9d93bb66ce63",
+  "frames": [
+   4589,
+   4590,
+   4591,
+   4592,
+   4593,
+   4594,
+   4595,
+   4596
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    360
+   ]
+  ]
+ },
+ "S059": {
+  "name": "Stiefel",
+  "source": "items/boots-16px_strip8.png",
+  "sha256": "6137ca65080af3d5fb924edeadc2fb38f81e0bc4ce12e061353cf315ec23addb",
+  "frames": [
+   4597,
+   4598,
+   4599,
+   4600,
+   4601,
+   4602,
+   4603,
+   4604
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    360
+   ]
+  ]
+ },
+ "S060": {
+  "name": "Ring",
+  "source": "items/ring-16px_strip8.png",
+  "sha256": "f984af6d52d5542c4a42407dc47a2bf33a2f8decb0d888e42894a022850ae0ae",
+  "frames": [
+   4605,
+   4606,
+   4607,
+   4608,
+   4609,
+   4610,
+   4611,
+   4612
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S061": {
+  "name": "Amulett",
+  "source": "items/amulet-16px_strip8.png",
+  "sha256": "e4193d97c55b276ab60ea8927b6d55e5b55d8fb1c3fc8ca15195cf9931268062",
+  "frames": [
+   4613,
+   4614,
+   4615,
+   4616,
+   4617,
+   4618,
+   4619,
+   4620
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S062": {
+  "name": "Schriftrolle",
+  "source": "items/spell-scroll-16px_strip8.png",
+  "sha256": "25ecd81ae2742c46c69aa2c7a35ffab6b056f9a804c7f8a9d12ba2fbf494f545",
+  "frames": [
+   4621,
+   4622,
+   4623,
+   4624,
+   4625,
+   4626,
+   4627,
+   4628
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S063": {
+  "name": "Zauberbuch",
+  "source": "items/spell-book-16px_strip8.png",
+  "sha256": "ea70b7d4bee9089c98c50d55a90ad2036fdd9ff2398728e1f07107c8c2827428",
+  "frames": [
+   4629,
+   4630,
+   4631,
+   4632,
+   4633,
+   4634,
+   4635,
+   4636
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S064": {
+  "name": "Brot",
+  "source": "items/bread-16px_strip8.png",
+  "sha256": "187b808bd9b11950dde15377cf59e62e15df4476323988bff414881fa9aff2dc",
+  "frames": [
+   4637,
+   4638,
+   4639,
+   4640,
+   4641,
+   4642,
+   4643,
+   4644
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S065": {
+  "name": "Wasser",
+  "source": "environment/water-16px_strip8.png",
+  "sha256": "967ccc85712d7f7afb31fa86cef6f0026d1946119145e863da1c1beb815a461e",
+  "frames": [
+   4645,
+   4646,
+   4647,
+   4648,
+   4649,
+   4650,
+   4651,
+   4652
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    240
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S066": {
+  "name": "Lava",
+  "source": "environment/lava-16px_strip12.png",
+  "sha256": "bac8dc76ebdd802d9e1bfe4d0976787f455d97ccddac3e1179bdb6506629dbac",
+  "frames": [
+   4653,
+   4654,
+   4655,
+   4656,
+   4657,
+   4658,
+   4659,
+   4660,
+   4661,
+   4662,
+   4663,
+   4664
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    2,
+    360
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    8,
+    360
+   ],
+   [
+    10,
+    120
+   ],
+   [
+    11,
+    120
+   ]
+  ]
+ },
+ "S067": {
+  "name": "Wasserfall",
+  "source": "environment/waterfall-16px_strip16.png",
+  "sha256": "ffba1b82ff16c141ee890819ff2410775ccc6d272614c847013eb1427afc068d",
+  "frames": [
+   4665,
+   4666,
+   4667,
+   4668,
+   4669,
+   4670,
+   4671,
+   4672,
+   4673,
+   4674,
+   4675,
+   4676,
+   4677,
+   4678,
+   4679,
+   4680
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    1,
+    360
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    7,
+    360
+   ],
+   [
+    10,
+    360
+   ],
+   [
+    12,
+    120
+   ],
+   [
+    14,
+    360
+   ]
+  ]
+ },
+ "S068": {
+  "name": "Fackel",
+  "source": "environment/wall-torch-16px_strip8.png",
+  "sha256": "4b36067bf0ec07369c4874ff8af2e24f6012ac3cdc2d5c55c7c20226c2c0a986",
+  "frames": [
+   4681,
+   4682,
+   4683,
+   4684,
+   4685,
+   4686,
+   4687,
+   4688
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    5,
+    360
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S069": {
+  "name": "Fahne",
+  "source": "environment/banner-16px_strip8.png",
+  "sha256": "6a35a7c992d8f71dbd2b96ded3fa2ad35ad929153ff50cf206e70bdd3fb3b906",
+  "frames": [
+   4689,
+   4690,
+   4691,
+   4692,
+   4693,
+   4694,
+   4695,
+   4696
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    120
+   ],
+   [
+    2,
+    360
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    120
+   ],
+   [
+    7,
+    120
+   ]
+  ]
+ },
+ "S070": {
+  "name": "Tür",
+  "source": "environment/door-16px_strip9.png",
+  "sha256": "27965b87a373b82c79909d7b9dd316e61a4c2ad6268fa7d5fde6989ed783c8c8",
+  "frames": [
+   4697,
+   4698,
+   4699,
+   4700,
+   4701,
+   4702,
+   4703,
+   4704,
+   4705
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    7,
+    240
+   ]
+  ]
+ },
+ "S071": {
+  "name": "Falle",
+  "source": "environment/spike-trap-16px_strip8.png",
+  "sha256": "5763c4fb1c7a97d5a0050321e4e79a90f6d0ae77bc8e923ac6cadf227d3faddc",
+  "frames": [
+   4706,
+   4707,
+   4708,
+   4709,
+   4710,
+   4711,
+   4712,
+   4713
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    120
+   ],
+   [
+    6,
+    240
+   ]
+  ]
+ },
+ "S072": {
+  "name": "Zerfallender Block",
+  "source": "environment/crumbling-block-16px_strip10.png",
+  "sha256": "9c027273df3d00e8defe1300dbf7658f11c43168cbc3968b41e20dfe40eee8f5",
+  "frames": [
+   4714,
+   4715,
+   4716,
+   4717,
+   4718,
+   4719,
+   4720,
+   4721,
+   4722,
+   4723
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    360
+   ],
+   [
+    3,
+    120
+   ],
+   [
+    4,
+    120
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    8,
+    240
+   ]
+  ]
+ },
+ "S073": {
+  "name": "Gras",
+  "source": "environment/tall-grass-16px_strip12.png",
+  "sha256": "c39c91fdfc7df92e02d209ce87363fd386c719441aaed007ce647498d3b8a740",
+  "frames": [
+   4724,
+   4725,
+   4726,
+   4727,
+   4728,
+   4729,
+   4730,
+   4731,
+   4732,
+   4733,
+   4734,
+   4735
+  ],
+  "delay": 120,
+  "compact": [
+   [
+    0,
+    240
+   ],
+   [
+    2,
+    120
+   ],
+   [
+    4,
+    360
+   ],
+   [
+    7,
+    360
+   ],
+   [
+    9,
+    240
+   ],
+   [
+    11,
+    120
+   ]
+  ]
+ },
+ "T001": {
+  "name": "Sonnenaufgang",
+  "source": "twemoji/1f305.png",
+  "sha256": "e8b023145aafe1f1c703767f898fb05b21f6ced489558eae5fddde159881af75",
+  "frames": [
+   322
+  ],
+  "delay": 65000
+ },
+ "T002": {
+  "name": "Mond",
+  "source": "twemoji/1f319.png",
+  "sha256": "3a9ada9e16379eb0bf8f470b439dfd62fbdffa694c18d1fc44a251a8479e768b",
+  "frames": [
+   342
+  ],
+  "delay": 65000
+ },
+ "T003": {
+  "name": "Erde",
+  "source": "twemoji/1f30d.png",
+  "sha256": "dd68a90128738c1fadf97d97fd491026da34f7322ccac973a8bfb60391a2bae3",
+  "frames": [
+   330
+  ],
+  "delay": 65000
+ },
+ "T004": {
+  "name": "Sonnenblume",
+  "source": "twemoji/1f33b.png",
+  "sha256": "cec65ee7ed23f5724798c193f8570661a789c210836ee2c8cb7dd16aacbcee18",
+  "frames": [
+   374
+  ],
+  "delay": 65000
+ },
+ "T005": {
+  "name": "Kaktus",
+  "source": "twemoji/1f335.png",
+  "sha256": "855735a62345bd8181c61f5cf427dd5ef9568b9d0d909d9168f2af835dd28e35",
+  "frames": [
+   368
+  ],
+  "delay": 65000
+ },
+ "T006": {
+  "name": "Tanne",
+  "source": "twemoji/1f332.png",
+  "sha256": "d35c71758cd923410540882660c3cbcbeaab510e140a09c23b2668a6fec52703",
+  "frames": [
+   365
+  ],
+  "delay": 65000
+ },
+ "T007": {
+  "name": "Ahornblatt",
+  "source": "twemoji/1f341.png",
+  "sha256": "d9d4ce021fdd0ca46b6aa1d4b40b9f8006670870ce70ae6e2916721cb5a0e1bb",
+  "frames": [
+   380
+  ],
+  "delay": 65000
+ },
+ "T008": {
+  "name": "Pilz",
+  "source": "twemoji/1f344.png",
+  "sha256": "683d32b95a5c7ce54e074ed874484226243cdc99f772235b8b32fc23b4e1641a",
+  "frames": [
+   384
+  ],
+  "delay": 65000
+ },
+ "T009": {
+  "name": "Welle",
+  "source": "twemoji/1f30a.png",
+  "sha256": "4a69c00ea80b023af25f19a556bf6d6512bfd40dddf1b4fe98aa39cb120f53e4",
+  "frames": [
+   327
+  ],
+  "delay": 65000
+ },
+ "T010": {
+  "name": "Schneemann",
+  "source": "twemoji/26c4.png",
+  "sha256": "de29aa8be3a8a209a0f897cadb8b4c1589c5e0b3af52bf24b30a5126cd3cdf4a",
+  "frames": [
+   3883
+  ],
+  "delay": 65000
+ },
+ "T011": {
+  "name": "Christbaum",
+  "source": "twemoji/1f384.png",
+  "sha256": "eb29ddb93eefdea899ba9216dd5541ada796a647ff339c891f620046d7cd1440",
+  "frames": [
+   449
+  ],
+  "delay": 65000
+ },
+ "T012": {
+  "name": "Kürbis",
+  "source": "twemoji/1f383.png",
+  "sha256": "9d61de2fd1711204049ee84d80114f880ceccede4158641cd0cdb5fb57c99523",
+  "frames": [
+   448
+  ],
+  "delay": 65000
+ },
+ "T013": {
+  "name": "Katze",
+  "source": "twemoji/1f408.png",
+  "sha256": "8d404fb3a6ffd07b3eff705baf8658ffe58d9184c17f0b6bac24202b98706649",
+  "frames": [
+   698
+  ],
+  "delay": 65000
+ },
+ "T014": {
+  "name": "Hund",
+  "source": "twemoji/1f436.png",
+  "sha256": "ac8393e853a619d8cd2b502abb1cee1f79af97fd511b24f0a7cf99d102b2d02f",
+  "frames": [
+   747
+  ],
+  "delay": 65000
+ },
+ "T015": {
+  "name": "Panda",
+  "source": "twemoji/1f43c.png",
+  "sha256": "e8530392ad4f41ab41a4f8264c080c11b1f3221dba5e0e29ee10ba74f3b02fba",
+  "frames": [
+   754
+  ],
+  "delay": 65000
+ },
+ "T016": {
+  "name": "Pinguin",
+  "source": "twemoji/1f427.png",
+  "sha256": "0fd516c143fc5ba90c72af6abf50178cf80a1f7d9f6eaeeee0a7816ce16e76ed",
+  "frames": [
+   732
+  ],
+  "delay": 65000
+ },
+ "T017": {
+  "name": "Schildkröte",
+  "source": "twemoji/1f422.png",
+  "sha256": "7902c3df616ed718f67e1f57635972a6e758740f2ef55d8d6198ffd407b08d69",
+  "frames": [
+   725
+  ],
+  "delay": 65000
+ },
+ "T018": {
+  "name": "Wal",
+  "source": "twemoji/1f433.png",
+  "sha256": "7854c6f4b20ef062f78982b45b814efb31f54b2a6da6d509b44abbc87e60fbb6",
+  "frames": [
+   744
+  ],
+  "delay": 65000
+ },
+ "T019": {
+  "name": "Schnecke",
+  "source": "twemoji/1f40c.png",
+  "sha256": "0c06f18c36589306325f9cbeb1bbc790ac49ebee8ea1a9627ffb3ca5782de817",
+  "frames": [
+   702
+  ],
+  "delay": 65000
+ },
+ "T020": {
+  "name": "Eule",
+  "source": "twemoji/1f989.png",
+  "sha256": "a4833d5247f38c2ba1b2a4396b483352ddb14850e3546613716de374bb622c61",
+  "frames": [
+   2878
+  ],
+  "delay": 65000
+ },
+ "T021": {
+  "name": "Schaf",
+  "source": "twemoji/1f40f.png",
+  "sha256": "a5f4c6aa43eaaef1b174eabcb18c32991e8ef89df67f1ccf1b40ec5a8bbf3e1c",
+  "frames": [
+   705
+  ],
+  "delay": 65000
+ },
+ "T022": {
+  "name": "Elefant",
+  "source": "twemoji/1f418.png",
+  "sha256": "23db1f7db7013309e6c1cc4c9b8b7cf19748f37a8c2c61be75552fcd2ff9b95f",
+  "frames": [
+   715
+  ],
+  "delay": 65000
+ },
+ "T023": {
+  "name": "Igel",
+  "source": "twemoji/1f994.png",
+  "sha256": "4678f75fbf23e6e02cc532995331eb3ee01c36ad573a7ecc214ab9f7fab9cbaf",
+  "frames": [
+   2889
+  ],
+  "delay": 65000
+ },
+ "T024": {
+  "name": "Marienkäfer",
+  "source": "twemoji/1f41e.png",
+  "sha256": "e69c8d33258983d26a64c123163df7cccdccffc8178e8c4365ae5c58e48040d3",
+  "frames": [
+   721
+  ],
+  "delay": 65000
+ },
+ "T025": {
+  "name": "Croissant",
+  "source": "twemoji/1f950.png",
+  "sha256": "578c799f6b1ea4c99c5c10dc0861a8610512b15609ca6418ae266277024781fc",
+  "frames": [
+   2816
+  ],
+  "delay": 65000
+ },
+ "T026": {
+  "name": "Brezel",
+  "source": "twemoji/1f968.png",
+  "sha256": "22003ed3c1614038cb10a23a5b85a679f057f122fba61b07ea7b946c2dd49f87",
+  "frames": [
+   2840
+  ],
+  "delay": 65000
+ },
+ "T027": {
+  "name": "Frühstück",
+  "source": "twemoji/1f373.png",
+  "sha256": "da9f5e2a4bc095bde6f7941f91b552a23f2ab1a96fc8313eec0c2a2c341b1146",
+  "frames": [
+   432
+  ],
+  "delay": 65000
+ },
+ "T028": {
+  "name": "Brot",
+  "source": "twemoji/1f35e.png",
+  "sha256": "6011a0fc34cdc014ae569269f6e10ef64de6bd1ad5143ee48d6ab5bf77808e6e",
+  "frames": [
+   411
+  ],
+  "delay": 65000
+ },
+ "T029": {
+  "name": "Pasta",
+  "source": "twemoji/1f35d.png",
+  "sha256": "1d62fc7df96e4134b133f52abecbcd75a7fcfac6292a8c05c6c19faa423e0aaf",
+  "frames": [
+   410
+  ],
+  "delay": 65000
+ },
+ "T030": {
+  "name": "Suppe",
+  "source": "twemoji/1f35c.png",
+  "sha256": "9e2d472c3baf45b4dc78b2cf59b48a24afc098accb8e732ae08417650c7e5ee4",
+  "frames": [
+   409
+  ],
+  "delay": 65000
+ },
+ "T031": {
+  "name": "Pommes",
+  "source": "twemoji/1f35f.png",
+  "sha256": "7305e5217a346aace5431ca7d4f064861e7af3b0b0340ad5c320b7c1e0bd6be3",
+  "frames": [
+   412
+  ],
+  "delay": 65000
+ },
+ "T032": {
+  "name": "Sushi",
+  "source": "twemoji/1f363.png",
+  "sha256": "6883717ed9371806eca48ba94dbcdf2d0526427f7ecf10ad1061d51564bb4208",
+  "frames": [
+   416
+  ],
+  "delay": 65000
+ },
+ "T033": {
+  "name": "Kuchen",
+  "source": "twemoji/1f370.png",
+  "sha256": "c318abb08870ca6eb984055f7a8d8a806f8c10030eda692914e72dbcbfc3f8a2",
+  "frames": [
+   429
+  ],
+  "delay": 65000
+ },
+ "T034": {
+  "name": "Eis",
+  "source": "twemoji/1f366.png",
+  "sha256": "da6497178954942846faf31e31778b4e1bf53b1d30205ce209f7986a6e153a9b",
+  "frames": [
+   419
+  ],
+  "delay": 65000
+ },
+ "T035": {
+  "name": "Erdbeere",
+  "source": "twemoji/1f353.png",
+  "sha256": "8b62f5751206763c048db98361c117abcef2734b39417c12698af8605a3cee16",
+  "frames": [
+   400
+  ],
+  "delay": 65000
+ },
+ "T036": {
+  "name": "Melone",
+  "source": "twemoji/1f349.png",
+  "sha256": "a573fa884368120947d55fd11267a1c28598fa4707260299600873462ac5df0b",
+  "frames": [
+   389
+  ],
+  "delay": 65000
+ },
+ "T037": {
+  "name": "Banane",
+  "source": "twemoji/1f34c.png",
+  "sha256": "c991e3f776811f53a631a43a177b51adf4ee68e9ad3b10b726b300149c2b2664",
+  "frames": [
+   393
+  ],
+  "delay": 65000
+ },
+ "T038": {
+  "name": "Donut",
+  "source": "twemoji/1f369.png",
+  "sha256": "7e373664a6c17b957fa0abf2a48a9c23ef235886bb9209f76f0639ab792a16d7",
+  "frames": [
+   422
+  ],
+  "delay": 65000
+ },
+ "T039": {
+  "name": "Tee",
+  "source": "twemoji/1f375.png",
+  "sha256": "6ef9af1142c477b9f5441529f5f34f1b05d7e416f00c8b48ee25c5e4f64a40a8",
+  "frames": [
+   434
+  ],
+  "delay": 65000
+ },
+ "T040": {
+  "name": "Milch",
+  "source": "twemoji/1f95b.png",
+  "sha256": "5e877abe86750cc4f08c954fb40ad5470ab2c6931b69d3a2e2517836ce3cf2a2",
+  "frames": [
+   2827
+  ],
+  "delay": 65000
+ },
+ "T041": {
+  "name": "Fahrrad",
+  "source": "twemoji/1f6b2.png",
+  "sha256": "3b4261100c6ca87fbd390f3ff9b5efd0cb758e3e640d68260897157403fbafdd",
+  "frames": [
+   2386
+  ],
+  "delay": 65000
+ },
+ "T042": {
+  "name": "Dampflok",
+  "source": "twemoji/1f682.png",
+  "sha256": "d96c7112fb325db04d665715bfd920e9248b5bf63558897a0c473a90eeeb8758",
+  "frames": [
+   2321
+  ],
+  "delay": 65000
+ },
+ "T043": {
+  "name": "Feuerwehr",
+  "source": "twemoji/1f692.png",
+  "sha256": "ffc4e9a5690ad7a3d2105fd0559eb3c544a8e3533c1dc7ae349f2e0122cce129",
+  "frames": [
+   2337
+  ],
+  "delay": 65000
+ },
+ "T044": {
+  "name": "Traktor",
+  "source": "twemoji/1f69c.png",
+  "sha256": "500d6532398ddf1a1755f414fa328d5e9e04782038f188c54c88fd1fa2a9b980",
+  "frames": [
+   2347
+  ],
+  "delay": 65000
+ },
+ "T045": {
+  "name": "Hubschrauber",
+  "source": "twemoji/1f681.png",
+  "sha256": "463a7eeb6c90686d6f7ea7916a32a2c5d9f3cc5b0dc2d3f43fc74a6f8f19339c",
+  "frames": [
+   2320
+  ],
+  "delay": 65000
+ },
+ "T046": {
+  "name": "Segelboot",
+  "source": "twemoji/26f5.png",
+  "sha256": "ead225c3a7c65d6b78bc07e38fc40c5ba8e1376758e22e01c47905901de2a4d6",
+  "frames": [
+   3899
+  ],
+  "delay": 65000
+ },
+ "T047": {
+  "name": "Ufo",
+  "source": "twemoji/1f6f8.png",
+  "sha256": "dae2767928cf4afa0349cf46a6c893df7d38e34f1a64d7d2acf4882ed0a11b10",
+  "frames": [
+   2516
+  ],
+  "delay": 65000
+ },
+ "T048": {
+  "name": "Ampel",
+  "source": "twemoji/1f6a6.png",
+  "sha256": "f4bd217ee47144d3cd3efb0a56484bd3ddb89e6fb7ef8dc503da1d339bd27b53",
+  "frames": [
+   2374
+  ],
+  "delay": 65000
+ },
+ "T049": {
+  "name": "Haus",
+  "source": "twemoji/1f3e0.png",
+  "sha256": "4a3ff7cc7a31c7623d0bc52bc2844ef31477092c400e9aae58e27dda38af07c6",
+  "frames": [
+   654
+  ],
+  "delay": 65000
+ },
+ "T050": {
+  "name": "Zelt",
+  "source": "twemoji/26fa.png",
+  "sha256": "52a4371a97873e1a9665d1e1ed2b4f3e1d4bd9b415c2c890e5778a0d648e674c",
+  "frames": [
+   3925
+  ],
+  "delay": 65000
+ },
+ "T051": {
+  "name": "Berg",
+  "source": "twemoji/1f3d4.png",
+  "sha256": "a257670f3069353c1bd3ed5d47d5269fd192bc3a4c38e15b7615380e52d2c63c",
+  "frames": [
+   642
+  ],
+  "delay": 65000
+ },
+ "T052": {
+  "name": "Strand",
+  "source": "twemoji/1f3d6.png",
+  "sha256": "32f32a2b4d4a97052e8a7d9a7778a7fa40901ef17658a8f8f88cf93fac9423e9",
+  "frames": [
+   644
+  ],
+  "delay": 65000
+ },
+ "T053": {
+  "name": "Gitarre",
+  "source": "twemoji/1f3b8.png",
+  "sha256": "9024f30371f99e85fb48784b1bfab9b8d9b90e4e53713e4b5fb6612e34c6c5ae",
+  "frames": [
+   501
+  ],
+  "delay": 65000
+ },
+ "T054": {
+  "name": "Kopfhörer",
+  "source": "twemoji/1f3a7.png",
+  "sha256": "96e389bc7e931917946bab3b7f6cb92a9949b7c13386c458f032b53602b0b69a",
+  "frames": [
+   484
+  ],
+  "delay": 65000
+ },
+ "T055": {
+  "name": "Musik",
+  "source": "twemoji/1f3b5.png",
+  "sha256": "a2bb3effc83f9edb92d54a9ad69cd84bbeff44df1150f44537897fdca16c6c31",
+  "frames": [
+   498
+  ],
+  "delay": 65000
+ },
+ "T056": {
+  "name": "Mikrofon",
+  "source": "twemoji/1f3a4.png",
+  "sha256": "f90956be5bea11d8a25e15f8b6280cf976f836b648648b20dec1148f824e632b",
+  "frames": [
+   481
+  ],
+  "delay": 65000
+ },
+ "T057": {
+  "name": "Film",
+  "source": "twemoji/1f3ac.png",
+  "sha256": "0952427c6f4fa6f960b8954afbf10c45ab099876ec25e748b73ade0757e88207",
+  "frames": [
+   489
+  ],
+  "delay": 65000
+ },
+ "T058": {
+  "name": "Kamera",
+  "source": "twemoji/1f4f7.png",
+  "sha256": "b1fcb4195f263e661c3fd4acc656f32e8a467ee28f50ba995cda9bb7902ae746",
+  "frames": [
+   1924
+  ],
+  "delay": 65000
+ },
+ "T059": {
+  "name": "Controller",
+  "source": "twemoji/1f3ae.png",
+  "sha256": "f5083b4905181260208a00a6f7a45947cffc9d66a3fc2295574f28498dff20c5",
+  "frames": [
+   491
+  ],
+  "delay": 65000
+ },
+ "T060": {
+  "name": "Würfel",
+  "source": "twemoji/1f3b2.png",
+  "sha256": "71a92260bbe0b8dc08285f1357c8fe6c6cd8b344dafc75391503f2dc3a2270c1",
+  "frames": [
+   495
+  ],
+  "delay": 65000
+ },
+ "T061": {
+  "name": "Pokal",
+  "source": "twemoji/1f3c6.png",
+  "sha256": "926ce5a398578129b6aae74a837809c7ead80dae6714c7b07ee90d8463b7479a",
+  "frames": [
+   572
+  ],
+  "delay": 65000
+ },
+ "T062": {
+  "name": "Volltreffer",
+  "source": "twemoji/1f3af.png",
+  "sha256": "917754b9ed772f82f25c6bbfcbe23be20de1cac899d1e33459315b98e26b7277",
+  "frames": [
+   492
+  ],
+  "delay": 65000
+ },
+ "T063": {
+  "name": "Basketball",
+  "source": "twemoji/1f3c0.png",
+  "sha256": "9fc51addbd8ea22a2bcd317359948ebe206cc14fab44bbffe769e72de9b07c6f",
+  "frames": [
+   509
+  ],
+  "delay": 65000
+ },
+ "T064": {
+  "name": "Tennis",
+  "source": "twemoji/1f3be.png",
+  "sha256": "8cec710397f973bf820bbc1f5b0d28cf321a717fd51cab4e701db2b08840ebab",
+  "frames": [
+   507
+  ],
+  "delay": 65000
+ },
+ "T065": {
+  "name": "Werkzeug",
+  "source": "twemoji/1f6e0.png",
+  "sha256": "9763416a9c0caa35c4d03ea2cd5c65e44e53e6324ae4f58671840fb16dd306d2",
+  "frames": [
+   2501
+  ],
+  "delay": 65000
+ },
+ "T066": {
+  "name": "Zahnrad",
+  "source": "twemoji/2699.png",
+  "sha256": "b0b96d48e5b0430370c056be87710aa7108527accd0065426967b4d62be428b1",
+  "frames": [
+   3871
+  ],
+  "delay": 65000
+ },
+ "T067": {
+  "name": "Schraubenschlüssel",
+  "source": "twemoji/1f527.png",
+  "sha256": "b497331283e0b67bf97838ae92489e2c28c6b00920ce621b080e16208bdec0a5",
+  "frames": [
+   1971
+  ],
+  "delay": 65000
+ },
+ "T068": {
+  "name": "Akku",
+  "source": "twemoji/1f50b.png",
+  "sha256": "73df329c32ab9240fa04c650932b4cb7ee73154cade20779d7e245953b0eeb01",
+  "frames": [
+   1943
+  ],
+  "delay": 65000
+ },
+ "T069": {
+  "name": "Laptop",
+  "source": "twemoji/1f4bb.png",
+  "sha256": "819bc014b47155dcf02f579f114823affaecab4a19d0e0346a280037b5fd1728",
+  "frames": [
+   1864
+  ],
+  "delay": 65000
+ },
+ "T070": {
+  "name": "Roboter",
+  "source": "twemoji/1f916.png",
+  "sha256": "3ee07ef63a271f85d7ae80d9f1a70b021cd1d31df387c603fa24c8f0ee7f8b2f",
+  "frames": [
+   2554
+  ],
+  "delay": 65000
+ },
+ "T071": {
+  "name": "Satellitenschüssel",
+  "source": "twemoji/1f4e1.png",
+  "sha256": "18a88adddc74bea5e29c6c0c3c59a90f191466ad159a6659bbb152e251bf83bd",
+  "frames": [
+   1902
+  ],
+  "delay": 65000
+ },
+ "T072": {
+  "name": "Wecker",
+  "source": "twemoji/23f0.png",
+  "sha256": "a765e00f57c3495ff9f8cdf203af7e11515d9d4ea82f024b9ef296d185307fc6",
+  "frames": [
+   3800
+  ],
+  "delay": 65000
+ },
+ "T073": {
+  "name": "Kalender",
+  "source": "twemoji/1f4c5.png",
+  "sha256": "71462858483307e28b27b196ddb845cb6962bca811014cb65bf631c4d0dc2a50",
+  "frames": [
+   1874
+  ],
+  "delay": 65000
+ },
+ "T074": {
+  "name": "Bücher",
+  "source": "twemoji/1f4da.png",
+  "sha256": "fc8b57ad79e827e5cedcc8cd01049e0354d2b41c8bdf0a191e49a0fc96c7dbcd",
+  "frames": [
+   1895
+  ],
+  "delay": 65000
+ },
+ "T075": {
+  "name": "Brief",
+  "source": "twemoji/2709.png",
+  "sha256": "d477147f66560195b6cde701d2505c3cb709737adcce677009a5e96861c30eba",
+  "frames": [
+   3930
+  ],
+  "delay": 65000
+ },
+ "T076": {
+  "name": "Schloss",
+  "source": "twemoji/1f512.png",
+  "sha256": "9b5bd88c22d68cf09e47d0a2aa4a7b70e58ff94fe9de6bb6dabd1bf94455c608",
+  "frames": [
+   1950
+  ],
+  "delay": 65000
+ },
+ "T077": {
+  "name": "Schlüssel",
+  "source": "twemoji/1f511.png",
+  "sha256": "21bfbad7dfc6848e0c5f1a7fd6b8cbb75b80dadeaf71b2703dc78e89dbebbb7f",
+  "frames": [
+   1949
+  ],
+  "delay": 65000
+ },
+ "T078": {
+  "name": "Farben",
+  "source": "twemoji/1f3a8.png",
+  "sha256": "ae8605683fb481f54e385dccfbe88988311172fb541f08d00321c67e67b122a2",
+  "frames": [
+   485
+  ],
+  "delay": 65000
+ },
+ "T079": {
+  "name": "Kompass",
+  "source": "twemoji/1f9ed.png",
+  "sha256": "27e06597a58984ef084f1e00332fa97c88acd7e3a683a579dd7de66648c96dc8",
+  "frames": [
+   3557
+  ],
+  "delay": 65000
+ },
+ "T080": {
+  "name": "Österreich",
+  "source": "twemoji/1f1e6-1f1f9.png",
+  "sha256": "142a07dbe921b527f70fdc915d2202a11d8100603522d361b506f01d7a595229",
+  "frames": [
+   29
+  ],
+  "delay": 65000
+ }
+}
